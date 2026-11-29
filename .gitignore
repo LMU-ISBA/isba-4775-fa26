@@ -73,8 +73,14 @@ instance/
 # Sphinx documentation
 docs/_build/
 
-# Internal docs (superpowers plans/specs)
+# Internal docs (superpowers plans/specs, agent skill config, glossary, ADRs)
 docs/
+
+# Agent skill domain docs, if a skill writes them outside docs/
+GLOSSARY.md
+GLOSSARY-MAP.md
+adr/
+.scratch/
 
 # PyBuilder
 .pybuilder/
@@ -141,6 +147,7 @@ celerybeat.pid
 
 # Environments
 .env
+.env.local
 .envrc
 .venv
 env/

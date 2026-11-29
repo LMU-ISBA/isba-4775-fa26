@@ -36,3 +36,23 @@ Finish authorized work without reconfirmation. If a clear next step exceeds
 that scope, end with one concise proposed action and "Proceed?" Treat "yes,"
 "proceed," or "accept" as authorization to execute it, without a pasted prompt.
 If declined, don't act. If revised, follow the revision.
+
+## Agent skills
+
+The `docs/agents/` files are private and gitignored, like the grading guide.
+
+### Issue tracker
+
+Issues and specs are local markdown files in `planning/issues/`, which is
+private and gitignored. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels, kept as a `Status:` line in each issue file. See
+`docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one glossary at `docs/GLOSSARY.md` and ADRs in `docs/adr/`,
+both private. Never create a glossary or ADR in a tracked folder. See
+`docs/agents/domain.md`.
