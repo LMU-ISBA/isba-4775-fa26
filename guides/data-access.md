@@ -673,6 +673,16 @@ file. Write the database name, the table name, and its columns in
 docs/data-access.md, with no secrets.
 ```
 
+Five lines in that prompt are there for a reason:
+
+| The prompt says | Why |
+| --- | --- |
+| "Start with how my resume site on the instance connects" | Your agent in this repository has never seen the database. The resume site's settings on the instance hold the address and a login that works |
+| "A login that can create a database and a user" | The resume site's own login usually can't do either one. The master login from the migration can, so your agent looks for it and tells you where it was |
+| "Don't print any password or connection string" | Whatever prints in the chat can end up in a log or a screenshot |
+| "A new database named agent_data" | Your agent's data stays apart from the resume site's tables, so a mistake here can't reach them |
+| "Show me the plan and wait for my answer" | The load runs on the database your live site depends on. You read every step before one of them runs |
+
 Read the plan before you approve it. Find the table design, and check that
 you recognize every column. Find which login the plan uses, and check that
 no step changes that login or your resume site's database.
