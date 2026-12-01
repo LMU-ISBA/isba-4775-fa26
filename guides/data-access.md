@@ -23,7 +23,8 @@ Brightspace.
 
 Start with the two idea videos, which run about 3 minutes each. "Who is
 asking?" covers identities, and "What may it do?" covers policies. Then
-choose your path and work through its sections in order. For each one:
+choose your path, S3 or RDS. You do one of them, not both. Work through its
+sections in order. For each one:
 
 1. Watch that section's video all the way through, without typing.
 2. Do the section from this guide. Copy the prompts and commands from here,
@@ -144,9 +145,10 @@ agent already reads.
 
 You chose S3 or RDS in the
 [workflow and agent lesson](workflow-and-agent.md#decide-where-your-data-goes).
-Do one path. If you haven't decided, choose S3 when your tool reads the
-whole file and filters it in Python. Choose RDS when you'd like SQL to do
-the filtering, or when your full dataset is larger than about 50 MB.
+Do one path, not both. Both earn the same credit. If you haven't decided,
+choose S3 when your tool reads the whole file and filters it in Python.
+Choose RDS when you'd like SQL to do the filtering, or when your full
+dataset is larger than about 50 MB.
 
 | | S3 path | RDS path |
 | --- | --- | --- |
