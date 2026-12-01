@@ -146,7 +146,7 @@ You chose S3 or RDS in the
 [workflow and agent lesson](workflow-and-agent.md#decide-where-your-data-goes).
 Do one path. If you haven't decided, choose S3 when your tool reads the
 whole file and filters it in Python. Choose RDS when you'd like SQL to do
-the filtering.
+the filtering, or when your full dataset is larger than about 50 MB.
 
 | | S3 path | RDS path |
 | --- | --- | --- |
@@ -175,7 +175,8 @@ aws sts get-caller-identity --profile isba-4775
 ```
 
 The output opens in a viewer that ends with `(END)`. Press q to get your
-prompt back. Find the line that starts with `"Arn"`. It should end in
+prompt back. On Windows, the output can print with no viewer, and there's
+nothing to quit. Find the line that starts with `"Arn"`. It should end in
 `user/isba-student`. That line is AWS answering "who is asking?" for your
 laptop. If it ends in `:root`, follow the fix in section 5 of the
 [AWS migration guide](aws-migration.md).
@@ -224,11 +225,13 @@ Your agent's answer above tells you which case you're in:
 - The file your tool reads is the only data file. That file is your full
   dataset, your known question is your data question, and you can skip the
   prompt below.
-- `data/` also holds a larger file that Git doesn't track. That file is
-  your full dataset, and the file your tool reads is a sample of it.
+- `data/` also holds a larger file, which Git may or may not track. That
+  file is your full dataset, and the file your tool reads is a sample of
+  it.
 
 If you meant to download a larger dataset and never did, use the file you
-have. You can upload a larger one later without changing any code.
+have. You can upload a larger one later under the same object name,
+without changing any code.
 
 This guide calls the copy in `data/` "the sample" from here on, even when
 it's your full dataset.
@@ -274,7 +277,9 @@ aws s3 ls --profile isba-4775
 
 You should see one line with `AccessDenied` and `s3:ListAllMyBuckets`.
 Your user has an identity, and no statement in its policy allows S3. That's
-the second question at work.
+the second question at work. If the command says your session expired
+instead, check that your browser is signed in as isba-student, then run the
+two commands from section 0 again.
 
 An IAM user can't change its own permissions, so root does this part. You
 replace the policy's text with a new version.
@@ -291,10 +296,9 @@ because the CLI picks up the browser's sign-in.
    https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/aws-ec2-deployment-policy.json
 5. Back in the console, click in the editor. Press Ctrl+A to select the
    old policy, then Ctrl+V to paste the new one over it. On a Mac, it's
-   Cmd+A, then Cmd+V. Scroll to the bottom of the editor. The last
-   statement should be named `AttachInstanceProfileInNorthernVirginia`.
-   If it isn't, the old policy is still there. Copy the file again and
-   paste again.
+   Cmd+A, then Cmd+V. Scroll through the editor and find a statement
+   named `ListBucketNames`. It's the seventh one. If it isn't there, the
+   old policy is still there. Copy the file again and paste again.
 6. Choose Next.
 7. Check the summary. S3 is now in the list of services.
 8. Make sure "Set this new version as the default" is ticked, and choose
@@ -363,11 +367,13 @@ If your data is more than one file, say so, and your agent will upload all
 of them.
 
 You should see the bucket's name, four settings that say `true`, and one
-line for your object. The two sizes should be the same number. Check it
-yourself. Replace `yourletters` with the end of your bucket's name first:
+line for your object. The two sizes should be the same number. Your agent
+may also try to read the bucket's versioning, ownership, or policy and get
+`AccessDenied`. Your policy doesn't allow those reads, and this step
+doesn't need them. Check it yourself. Replace `yourletters` with the end of your bucket's name first:
 
 ```bash
-aws s3 ls s3://isba-4775-data-yourletters --profile isba-4775
+aws s3 ls s3://isba-4775-data-yourletters --recursive --profile isba-4775
 ```
 
 The number before the object's name is its size in bytes.
@@ -522,6 +528,9 @@ create the file if you don't have it yet. The error includes your AWS
 account number and your instance's ID. Your repository is private, so you
 can leave them in.
 
+If step 4 works and the file uploads, stop. Tell your agent the write
+wasn't denied, and ask which identity ran it.
+
 If step 1 says it can't find credentials, the profile isn't attached yet.
 Wait a minute, then ask your agent to check the attachment.
 
@@ -559,6 +568,8 @@ Change the tool in agent.py to read my data from S3.
   and show it at the bottom of the page, next to the environment name
   and the commit.
 - Keep the tool's inputs and its output the same.
+- If my full dataset's format or field names differ from the
+  sample's, tell me before you change the tool.
 
 Add boto3 to the requirements. Add a test for each source that runs
 without AWS. Then run the tests and ruff.
@@ -642,8 +653,10 @@ details are in docs/instance.md. Using the AWS CLI profile isba-4775 and SSH,
 find the database's address and a login that can create a database
 and a user. Start with how my resume site on the instance connects.
 If that login can't do both, look for the master login from the AWS
-migration and tell me where you found it. Don't print any password
-or connection string. If neither works, stop and give me options.
+migration and tell me where you found it. The migration plan and
+notes in my resume site's repository say where its password is kept.
+Don't print any password or connection string. If neither works,
+stop and give me options.
 
 Then plan how to put my Project 02 data, [path to your file], in a
 new database named agent_data on that same RDS instance:
@@ -698,7 +711,8 @@ nothing in the resume site's database to get there. Use the login
 that created agent_data. If it can't create a user, stop and give me
 options.
 
-Generate the password on the instance, and write the connection
+Generate the password on the instance, with letters and digits
+only, and write the connection
 string straight into my app's two environment files there, staging
 and production, as DATABASE_URL, in the plain form that starts with
 postgresql://. Leave my resume site's environment file alone. Never
@@ -758,12 +772,15 @@ Here's what you should see:
 | 1 | `agent_reader` | Your app connects as its own user, and not as the owner |
 | 2 | The same row count as before | SELECT works |
 | 3 | `permission denied for table` and your table's name | Nothing grants INSERT, so the database says no |
-| 4 | `permission denied for table` and a resume site table's name | The user can get in the door of that database, and it can't read anything there |
+| 4 | `permission denied for table` and a resume site table's name. `permission denied for database` or `for schema` is also fine | The user can't read anything in that database |
 
 The error in step 3 is the result you want, and it's the second half of
 your evidence. Copy the whole error as text now. Paste it into
 `docs/exercise-10.md` under a heading named "Part 2: data access," and
 create the file if you don't have it yet.
+
+If step 3 works and the row goes in, stop. Tell your agent the write wasn't
+denied, and ask which user ran it.
 
 You're done with this part when steps 1 and 2 work, steps 3 and 4 are
 denied, and the error from step 3 is pasted in `docs/exercise-10.md`.
@@ -880,19 +897,21 @@ Show me the production log lines for the question I asked a moment
 ago. Which line says where the data came from?
 ```
 
-Five things can go wrong here, and each has a place to look:
+Seven things can go wrong here, and each has a place to look:
 
 | What you see | What it usually means | What to do |
 | --- | --- | --- |
 | A red X on Tests | A test tried to reach AWS or the database from GitHub's runner | Follow [When a step is red](staging-and-production.md#when-a-step-is-red) |
 | A red X on Secrets scan | A new test holds a made-up password or connection string that looks real to the scanner | The same steps. Ask your agent to change the test's value, and don't turn the scan off |
 | Staging says the source is the sample file | The setting isn't in the staging environment file, or the file has a different name for it | Ask your agent to compare the names in the code with the names in the file, without printing values |
-| Staging shows an error where the answer should be | The app reached AWS and was refused, or couldn't connect | Ask for the staging log lines, and read the error before you change anything |
+| Staging shows an error where the answer should be | The app reached AWS and was refused, or couldn't connect | Ask for the staging log lines, and read the error before you change anything. Then ask your agent for the cause. Don't approve a change that gives the role, the database user, or the login more access. The fix is in the code, a setting, or the attachment |
+| Staging answers, but not with the answer in `docs/known-question.md` | The app read different data from the data you checked | Ask for the staging log lines for that question, and read the source and how many records came back |
+| Production is wrong after Promote | The new commit behaves differently there | Follow [If a release goes wrong](staging-and-production.md#if-a-release-goes-wrong) |
 | On the RDS path, the staging log says `OperationalError`, and the same code read the table when your agent tested it by hand | The app can't open an encrypted connection from inside its service. The service can't read its home folder, and the PostgreSQL library stops there | Ask your agent to connect with `sslcertmode` set to `disable`, in the code. Don't change the service or the environment files |
 
-Copy your data question and the answer from the production page as text,
-and paste them into `docs/exercise-10.md` under "Part 2: data access."
-That's the first half of your evidence.
+Copy your data question, the answer, and the line at the bottom of the
+production page as text, and paste them into `docs/exercise-10.md` under
+"Part 2: data access." That's the first half of your evidence.
 
 You're done with this section when production shows the same commit as
 staging, names your bucket or your database as its source, and answers your
@@ -906,7 +925,8 @@ file as Part 1, `docs/exercise-10.md`, under a heading named "Part 2: data
 access." It has three things:
 
 1. Your data question and your agent's answer, copied as text from your
-   production page.
+   production page, with the line at the bottom of the page. That line
+   has the environment, the commit, and the data source.
 2. The denied write, copied as text: the upload error from your instance,
    or the INSERT error from `agent_reader`.
 3. One sentence, in your own words, on what your agent can reach and what
@@ -920,7 +940,7 @@ sentence yourself.
 Your bucket name, your role name, and your database user's name can go in
 the file. So can the AWS account number and the instance ID that show up
 inside the S3 error. They're names, and nobody can sign in with them.
-Passwords, keys, and connection strings can't.
+Passwords, access keys, and connection strings can't.
 
 Before you write the sentence, say the whole thing back:
 
@@ -934,7 +954,7 @@ Then ask:
 
 ```text
 Check that docs/exercise-10.md and docs/data-access.md hold no
-password, key, or connection string. Then commit and push.
+password, access key, or connection string. Then commit and push.
 ```
 
 This push deploys to staging, because every push does. Staging is then one
@@ -962,8 +982,10 @@ push is on GitHub.
 - The [Project 02 requirements](../projects/project-02.md#dates) have the
   dates.
 
-When your data changes, upload the new file to the same bucket, or load it
-into the same table. You don't push or promote anything, because the code
+When your data changes, upload the new file to the same bucket under the
+same object name, or replace the rows in the same table. If the object's
+name changes, change DATA_KEY in both environment files and restart both
+services. You don't push or promote anything, because the code
 didn't change.
 
 If you stop partway, write down the last "You're done" line you passed.

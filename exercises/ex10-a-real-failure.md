@@ -53,7 +53,9 @@ In the same `docs/exercise-10.md`, add a heading named "Part 2: data
 access" with three things under it:
 
 1. Your agent's answer to a question only your data answers. Copy the
-   question and the answer as text from your production page.
+   question, the answer, and the line at the bottom of the page as text
+   from your production page. That line has the environment, the commit,
+   and the data source.
 2. One denied write, copied as text. On the S3 path, it's the error from
    an upload you tried on your instance. On the RDS path, it's the error
    from an INSERT by your read-only database user.
