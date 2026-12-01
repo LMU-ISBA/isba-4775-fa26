@@ -1060,7 +1060,8 @@ checked. Then fix it, and tell me what you changed and why.
 ```
 
 4. Push again. Every push runs the whole checklist from the top.
-5. Write down what you saw, the cause, and the fix. That's Exercise 10.
+5. Write down what you saw, the cause, and the fix. That's Part 1 of
+   Exercise 10.
 
 ### Check staging
 
@@ -1317,11 +1318,12 @@ are strong enough to catch what you caught by looking.
   and one commit moved from staging to production. Submit both addresses
   and both passwords in Brightspace. The passwords stay out of your
   repository.
-- Tuesday, December 1, is the LMU Data Center tour. Meet in University Hall
-  in front of Einstein Bros. Bagels.
-- Your app reads the saved data in your repository for now. In class on
-  Thursday, December 3, the data moves to S3 or RDS, and the agent gets
-  access to only what it needs.
+- The LMU Data Center tour on Tuesday, December 1, is postponed, with the
+  date to come.
+- Your app reads the saved data in your repository for now. In the
+  [data access lesson](data-access.md), the data moves to S3 or RDS, and
+  the agent gets access to only what it needs. It's a guide and videos,
+  released December 1.
 - The [Project 02 requirements](../projects/project-02.md#dates) have the
   dates and the parts that changed.
 
@@ -1339,5 +1341,6 @@ minutes, post in the course's General Teams channel with what you ran and
 what you saw, or send me a DM.
 
 If something breaks between now and December 3, write down what you saw and
-what fixed it. Exercise 10 is now one real failure from your own project,
-in your own words, due Tuesday, December 8.
+what fixed it. Part 1 of Exercise 10 is one real failure from your own
+project, in your own words. Part 2 is your evidence from the data access
+lesson. Both are due Tuesday, December 8.

@@ -137,7 +137,7 @@ Codespace shutdown guide feedback within the credit/no-credit assessment.
 | 07 | Migrate your site from Railway to AWS: EC2, RDS, verified cutover, and a diagram | Build | Tue 11/10, 1:45 PM |
 | 08 | Real data and your first model calls: about 20 records for your posting, then one record sent to a model three ways | Build | Tue 11/17, 1:45 PM |
 | 09 | A workflow and an agent: one question answered two ways in Python, from steps you write first, with one tool, a step limit, and a comparison of the runs | Build | Tue 11/24, 1:45 PM |
-| 10 | **One real failure from your Project 02 work: what you saw, the cause, and the fix, in your own words** | Troubleshoot | Tue 12/8, 1:45 PM |
+| 10 | **One real failure from your Project 02 work, in your own words, and your evidence from the data access lesson** | Troubleshoot | Tue 12/8, 1:45 PM |
 
 Ex01 and Ex02 were due at 1:45 PM, before class, and Ex03 is due at the same
 time on Thu 10/1. The Railway migration is a Project 1 requirement, taught on
@@ -337,8 +337,8 @@ Labor Day and Autumn Day fall on days this course doesn't meet.
 | Thu 11/19 | A workflow and an agent, continued: the workflow rebuilt from steps you write first, then the agent with one tool and a step limit, and the comparison | Bring Tuesday's `workflow.py` run and your `my-workflow-and-agent` wiki page. | |
 | Tue 11/24 | No class meeting. Staging and production: your agent behind a page, checks in GitHub Actions, a staging deploy, and promotion to production. CI/CD and DevOps. You work through the [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/staging-and-production.md) and its videos on your own schedule | Have your AWS site working. If you get stuck, post in the course's General Teams channel, or send me a DM. | Ex09 |
 | Thu 11/26 | No class, Thanksgiving | | |
-| Tue 12/1 | LMU Data Center tour with [Jeff Solomon](https://its.lmu.edu/whoweare/staff/infrastructureservices/) | Meet in University Hall in front of Einstein Bros. Bagels. | |
-| Thu 12/3 | Data access: your data in S3 or RDS with least privilege, the agent's refusal, and a schedule for your workflow | Submit M2 before class at 1:45 PM. Know whether your data goes to S3 or RDS. | M2 |
+| Tue 12/1 | No class meeting. Data access: your data in S3 or RDS with least privilege, as a [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/data-access.md) and videos. The LMU Data Center tour is postponed | Have your agent live on staging and production. | |
+| Thu 12/3 | Help with M2 and the data access lesson, a schedule for your workflow, and final interview practice | Submit M2 before class at 1:45 PM. Start the data access lesson. | M2 |
 | Tue 12/8 | M3 shown live in class, then evals: five cases you write and one trace. Then the blog post and LinkedIn draft workshop, and an outside monitor | Bring three questions your data can answer, with the answers you expect. | Ex10, M3 |
 | Thu 12/10 | Final interview practice in pairs, and a course retrospective | Submit Project 02 before class at 1:45 PM. | Project 02 |
 
@@ -374,6 +374,10 @@ to December 17. The Project 02 requirements list every change.
 The November 24 revision replaces the November 24 class meeting with a
 guide and videos that you work through on your own schedule. M2 moves to
 Thursday, December 3, at 1:45 PM.
+
+The December 1 revision postpones the LMU Data Center tour, with the date to
+come. The data access lesson takes its place, as a guide and videos, and
+Exercise 10 gains a second part.
 
 ### Prepare before class
 

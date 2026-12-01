@@ -326,7 +326,7 @@ also works. You don't need a vector database for this project.
 
 Today you only decide. Your workflow still runs on your saved records, so
 you can check its output against them. You load the full dataset into
-AWS storage in class on Thursday, December 3.
+AWS storage in the [data access lesson](data-access.md).
 
 ### Build it from your steps
 

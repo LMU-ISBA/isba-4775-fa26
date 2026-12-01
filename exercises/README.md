@@ -40,7 +40,7 @@ for the full instructions.
 | 07 | Migrate your site from Railway to AWS: EC2, RDS, verified cutover, and a diagram | Build | Tue 11/10, 1:45 PM | [instructions](ex07-aws-migration.md) |
 | 08 | Real data and your first model calls: about 20 records for your posting, then one record sent to a model three ways | Build | Tue 11/17, 1:45 PM | [guide](../guides/first-model-call.md) |
 | 09 | A workflow and an agent: one question answered two ways in Python, from steps you write first, with one tool, a step limit, and a comparison of the runs | Build | Tue 11/24, 1:45 PM | [guide](../guides/workflow-and-agent.md) |
-| 10 | **One real failure from your Project 02 work: what you saw, the cause, and the fix, in your own words** | Troubleshoot | Tue 12/8, 1:45 PM | [instructions](ex10-a-real-failure.md) |
+| 10 | **One real failure from your Project 02 work, in your own words, and your evidence from the data access lesson: your agent's answer from your data on AWS, and one denied write** | Troubleshoot | Tue 12/8, 1:45 PM | [instructions](ex10-a-real-failure.md) |
 
 Exercise 03 collects the spec, implementation plan, and migration plan from
 the resume-site build and the Azure migration. The Railway migration is a

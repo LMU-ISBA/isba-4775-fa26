@@ -40,13 +40,19 @@ changes:
   points to 40.
 - The decision record has three parts.
 - Your data can live in S3 or RDS.
-- Exercise 10 is one real failure from your own project, due December 8.
+- Exercise 10 is one real failure from your own project and your evidence
+  from the data access lesson, due December 8.
 
 If you already built a part that was cut, you can keep it.
 
 On November 24, M2 moved from December 1 to Thursday, December 3, at 1:45
 PM. The staging and production lesson has no class meeting, so you have
 more time to do it on your own.
+
+On December 1, the LMU Data Center tour was postponed, with the date to
+come. The [data access lesson](../guides/data-access.md) took its place, as
+a guide and videos with no class meeting. Exercise 10 gained a second part,
+your evidence from that lesson.
 
 ## Dates
 
@@ -61,8 +67,8 @@ a late one loses 10% per day, down to a floor of 50%.
 | Thu 11/12, 1:45 PM | Your posting, chosen from your three, and one next-step posting. You can switch among the three until 11/17 | |
 | Tue 11/17 | M1: your PRD, your data source, and two architectures with cost estimates. If you don't want to start from scratch, you can look for an open source project to extend. That search is optional. Name your choice and your reason, add a diagram, and rename your repository. Submit your repository URL in Brightspace, then keep building. I'll read your design and tell you by Thu 11/19 if something has to change | 60 |
 | Tue 11/24 | No class meeting. Staging and production is a guide and videos that you work through on your own schedule | |
-| Tue 12/1 | LMU Data Center tour. Nothing is due | |
-| Thu 12/3, 1:45 PM | M2: your app is live at your production address, `agent.yourname.com`, behind a password, and one commit moved from staging to production through GitHub Actions. Submit both addresses and both passwords in Brightspace. In class, your data moves to S3 or RDS, and your agent gets access to only what it needs | 75 |
+| Tue 12/1 | No class meeting. The [data access lesson](../guides/data-access.md) is a guide and videos: your data moves to S3 or RDS, and your agent gets access to only what it needs. Nothing is due | |
+| Thu 12/3, 1:45 PM | M2: your app is live at your production address, `agent.yourname.com`, behind a password, and one commit moved from staging to production through GitHub Actions. Submit both addresses and both passwords in Brightspace | 75 |
 | Tue 12/8 | M3: your agent answers a grounded question with a tool, from your data on AWS. You'll show it live in class. Exercise 10 is due | 75 |
 | Thu 12/10, 1:45 PM | Project 02 is submitted, with the areas no milestone covers | 90 |
 | Mon 12/14 to Thu 12/17 | Final whiteboard interview, by appointment, worth a separate 300 points | |
@@ -190,7 +196,8 @@ flowchart TD
 ```
 
 Your deployment policy from the AWS migration covers the instance and RDS.
-S3 needs more permissions, and the December 3 class adds them. A different
+S3 needs more permissions, and the
+[data access lesson](../guides/data-access.md) adds them. A different
 design needs different permissions, written with least privilege the same
 way.
 
