@@ -42,7 +42,8 @@ agent.
 
 Your screen won't match mine word for word, because your agent writes its
 own answers and your data is different. Go by what this guide says you
-should see.
+should see. Your agent may end a reply with its own next step and
+"Proceed?" Say no, and use the next prompt in this guide.
 
 Every section has a video, and they're all posted in this week's module.
 
@@ -242,8 +243,9 @@ without changing any code.
 This guide calls the copy in `data/` "the sample" from here on, even when
 it's your full dataset.
 
-In the second case, write a question the sample can't answer. Replace the
-bracketed parts with your question and the larger file's path, then ask:
+In the second and third cases, write a question the sample can't answer.
+Replace the bracketed parts with your question and the path to your full
+dataset, then ask:
 
 ```text
 Here's my data question: [your question]. My full dataset is at
@@ -366,8 +368,8 @@ bytes next to the object's size. Write the bucket name and the
 object's key in docs/data-access.md, with no secrets.
 ```
 
-If your data is more than one file, say so, and your agent will upload all
-of them.
+If you combined several files in section 0, use the combined file here.
+Your app reads one object.
 
 You should see the bucket's name, four settings that say `true`, and one
 line for your object. The two sizes should be the same number. Your agent
@@ -416,7 +418,8 @@ docs/instance.md and the bucket is in docs/data-access.md.
 - Give it one inline policy named read-one-bucket, which allows
   s3:ListBucket on my bucket and s3:GetObject on its objects.
 - Don't add tags, and don't attach any other policy.
-- Attach the instance profile to my instance. Don't restart it.
+- Attach the instance profile to my instance. Don't restart it. If
+  my instance already has a profile, stop and tell me.
 
 Show me the trust policy and the inline policy before you create
 anything, and wait for my answer. When it's done, save both in
@@ -919,7 +922,7 @@ Seven things can go wrong here, and each has a place to look:
 | What you see | What it usually means | What to do |
 | --- | --- | --- |
 | A red X on Tests | A test tried to reach AWS or the database from GitHub's runner | Follow [When a step is red](staging-and-production.md#when-a-step-is-red) |
-| A red X on Secrets scan | A new test holds a made-up password or connection string that looks real to the scanner | The same steps. Ask your agent to change the test's value, and don't turn the scan off |
+| A red X on Secrets scan | A new test holds a made-up password or connection string that looks real to the scanner | The same steps. If it's a made-up value in a test, ask your agent to change it. If it's a real password or key, send me a DM before you do anything else. Don't turn the scan off |
 | Staging says the source is the sample file | The setting isn't in the staging environment file, or the file has a different name for it | Ask your agent to compare the names in the code with the names in the file, without printing values |
 | Staging shows an error where the answer should be | The app reached AWS and was refused, or couldn't connect | Ask for the staging log lines, and read the error before you change anything. Then ask your agent for the cause. Don't approve a change that gives the role, the database user, or the login more access. The fix is in the code, a setting, or the attachment |
 | Staging answers, but not with the answer in `docs/known-question.md` | The app read different data from the data you checked | Ask for the staging log lines for that question, and read the source and how many records came back |
@@ -959,12 +962,13 @@ the file. So can the AWS account number and the instance ID that show up
 inside the S3 error. They're names, and nobody can sign in with them.
 Passwords, access keys, and connection strings can't.
 
-Before you write the sentence, say the whole thing back:
+Before you write the sentence, say the whole thing back. Replace the
+brackets with your explanation:
 
 ```text
-I'll explain who is asking when my app reads its data, what that
-identity may do, and what happens when it tries to write. Tell me
-only where I'm wrong.
+Here's who is asking when my app reads its data, what that identity
+may do, and what happens when it tries to write: [your explanation].
+Tell me only where I'm wrong.
 ```
 
 Then ask:
