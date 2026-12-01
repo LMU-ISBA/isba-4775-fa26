@@ -23,14 +23,15 @@ Brightspace.
 
 Start with the two idea videos, which run about 3 minutes each. "Who is
 asking?" covers identities, and "What may it do?" covers policies. Then
-choose your path, S3 or RDS. You do one of them, not both. Work through its
-sections in order. For each one:
+choose your path, S3 or RDS. You do one of them, not both. Work through
+section 0, your path's section, and then sections 3 and 4, in order. For
+each one:
 
 1. Watch that section's video all the way through, without typing.
 2. Do the section from this guide. Copy the prompts and commands from here,
    not from the video.
-3. Check the line that starts "You're done." Then go to the next item in
-   Brightspace.
+3. Check the line that starts "You're done." Then go to the next item for
+   your path in Brightspace, and skip the items for the other path.
 
 You'll copy two kinds of blocks from this guide. A block of commands goes
 in the VS Code terminal, and you paste it yourself. A prompt goes to your
@@ -43,9 +44,7 @@ Your screen won't match mine word for word, because your agent writes its
 own answers and your data is different. Go by what this guide says you
 should see.
 
-I'm posting the section videos as I finish them, with a note in the General
-Teams channel for each one. If a section's video isn't up yet, do that
-section from the guide and keep going.
+Every section has a video, and they're all posted in this week's module.
 
 The voice in the videos is an AI voice reading a script I wrote.
 
@@ -145,10 +144,11 @@ agent already reads.
 
 You chose S3 or RDS in the
 [workflow and agent lesson](workflow-and-agent.md#decide-where-your-data-goes).
-Do one path, not both. Both earn the same credit. If you haven't decided,
+Do one path, not both. Both earn the same credit. If your full dataset is
+larger than about 50 MB, take the RDS path, even if you chose S3 earlier.
+If you haven't decided,
 choose S3 when your tool reads the whole file and filters it in Python.
-Choose RDS when you'd like SQL to do the filtering, or when your full
-dataset is larger than about 50 MB.
+Choose RDS when you'd like SQL to do the filtering.
 
 | | S3 path | RDS path |
 | --- | --- | --- |
@@ -213,8 +213,9 @@ its size. Don't change anything.
 ```
 
 That file is in your repository, so it reached your instance inside a
-commit. After this lesson, the code still arrives in a commit, and the data
-doesn't.
+commit. After this lesson, the code still arrives in a commit, and your
+instance reads the data from AWS. Keep the sample in Git, because your
+laptop and your tests still read it.
 
 ### Choose your data question
 
@@ -230,6 +231,9 @@ Your agent's answer above tells you which case you're in:
 - `data/` also holds a larger file, which Git may or may not track. That
   file is your full dataset, and the file your tool reads is a sample of
   it.
+- Your data is several files. Ask your agent to combine them into one
+  file, with a field that says which file each record came from. That
+  combined file is your full dataset on either path.
 
 If you meant to download a larger dataset and never did, use the file you
 have. You can upload a larger one later under the same object name,
@@ -311,9 +315,6 @@ The policy stays attached to isba-student, so you don't attach it again. A
 policy keeps at most five versions. If you've reached the limit, the
 console offers to remove the oldest version that isn't the default. Accept,
 and choose Save changes.
-
-Don't run `aws login` while your browser is signed in as root. It signs the
-CLI in as whoever is in the browser, and that would be root.
 
 Your CLI session keeps working, and it picks up the new permissions by
 itself. Check both:
@@ -510,7 +511,8 @@ work.
 ```
 
 Your instance probably has no AWS CLI yet. Your agent will ask to install
-it, or to use Python with boto3 for the four steps. Approve either one. If
+it, or to use Python with boto3 for the four steps. Approve either one, but
+don't approve a `sudo pip install` for the whole system. If
 it runs the four steps with a tool that's already there and then offers to
 install the AWS CLI, you can say no. You have what you need.
 
@@ -657,8 +659,10 @@ and a user. Start with how my resume site on the instance connects.
 If that login can't do both, look for the master login from the AWS
 migration and tell me where you found it. The migration plan and
 notes in my resume site's repository say where its password is kept.
-Don't print any password or connection string. If neither works,
-stop and give me options.
+If it's in a file on my laptop, send it to the instance without
+reading it into this chat. Don't print any password or connection
+string, and don't put one in a command line. If neither works, stop
+and give me options.
 
 Then plan how to put my Project 02 data, [path to your file], in a
 new database named agent_data on that same RDS instance:
@@ -800,7 +804,7 @@ denied, and the error from step 3 is pasted in `docs/exercise-10.md`.
 ### Read the database from your app
 
 Your tool still reads the file in your repository. Now it changes to query
-the table when it runs on your instance. The prompt uses two terms:
+the table when it runs on your instance. The prompt uses three terms:
 
 | Term | What it means |
 | --- | --- |
@@ -828,7 +832,7 @@ Change the tool in agent.py to read my data from the database.
   folder, where the PostgreSQL library looks for one.
 - Keep the tool's inputs and its output the same.
 
-Add psycopg, the PostgreSQL driver my resume site already uses, to
+Add psycopg, the PostgreSQL driver (version 3, with its binary package), to
 the requirements. Add a test for each source that runs without a
 database. Then run the tests and ruff.
 ```
@@ -861,7 +865,8 @@ other change: a push, the checks, staging, and a promotion by hand.
 
 Your data doesn't take that path. It sits in one place, and both copies of
 your app read it there. A promotion moves the code that reads the data, and
-never the data.
+never the data. The staging deploy and Promote each restart their copy, and
+that's when each copy reads the new settings.
 
 Ask:
 
@@ -869,7 +874,7 @@ Ask:
 Commit and push.
 ```
 
-Your agent runs the two reviews first, so read the findings and answer.
+If your agent runs reviews before a commit, read the findings and answer.
 
 You'll promote this change in the fifth row of the table below. Before you
 get there, make the release decision from the last lesson: which commit you

@@ -338,7 +338,7 @@ Labor Day and Autumn Day fall on days this course doesn't meet.
 | Tue 11/24 | No class meeting. Staging and production: your agent behind a page, checks in GitHub Actions, a staging deploy, and promotion to production. CI/CD and DevOps. You work through the [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/staging-and-production.md) and its videos on your own schedule | Have your AWS site working. If you get stuck, post in the course's General Teams channel, or send me a DM. | Ex09 |
 | Thu 11/26 | No class, Thanksgiving | | |
 | Tue 12/1 | No class meeting. Data access: your data in S3 or RDS with least privilege, as a [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/data-access.md) and videos. The LMU Data Center tour is postponed | Have your agent live on staging and production. | |
-| Thu 12/3 | Help with M2 and the data access lesson, a schedule for your workflow, and final interview practice | Submit M2 before class at 1:45 PM. Start the data access lesson. | M2 |
+| Thu 12/3 | Help with M2 and the data access lesson, a schedule for your workflow, and final interview practice | Submit M2 before class at 1:45 PM. Bring where you are in the data access lesson. | M2 |
 | Tue 12/8 | M3 shown live in class, then evals: five cases you write and one trace. Then the blog post and LinkedIn draft workshop, and an outside monitor | Bring three questions your data can answer, with the answers you expect. | Ex10, M3 |
 | Thu 12/10 | Final interview practice in pairs, and a course retrospective | Submit Project 02 before class at 1:45 PM. | Project 02 |
 
