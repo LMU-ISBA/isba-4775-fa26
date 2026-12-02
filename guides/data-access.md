@@ -160,6 +160,31 @@ Choose RDS when you'd like SQL to do the filtering.
 | Root is needed | Once, to paste a policy | Never |
 | Your sections | 0, 1, 3, and 4 | 0, 2, 3, and 4 |
 
+Both paths start and end with the same sections. Here's the order of the
+work, with each box named for a heading in this guide:
+
+```mermaid
+flowchart TD
+    P0["0. Start on production<br>Choose your data question"]
+    P0 --> S1 & R1
+
+    subgraph S3path ["1. S3 path"]
+        S1["Add the S3 permissions<br>(root, once)"] --> S2["Create the bucket<br>and upload your data"]
+        S2 --> S3b["Give your instance a role"]
+        S3b --> S4["Ask who the instance is<br>(upload denied)"]
+        S4 --> S5["Read the bucket from your app"]
+    end
+
+    subgraph RDSpath ["2. RDS path"]
+        R1["Load your data<br>into a new database"] --> R2["Create a read-only user"]
+        R2 --> R3["Ask who the database user is<br>(INSERT denied)"]
+        R3 --> R4["Read the database from your app"]
+    end
+
+    S5 & R4 --> P3["3. Release it"]
+    P3 --> P4["4. Record your evidence"]
+```
+
 On your laptop, your app keeps reading the sample in `data/` on both paths.
 Your laptop has no role, and your database only accepts connections from
 your instance. The copies on your instance read from AWS.
