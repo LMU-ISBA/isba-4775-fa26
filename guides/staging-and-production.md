@@ -1318,8 +1318,8 @@ are strong enough to catch what you caught by looking.
   and one commit moved from staging to production. Submit both addresses
   and both passwords in Brightspace. The passwords stay out of your
   repository.
-- The LMU Data Center tour on Tuesday, December 1, is postponed, with the
-  date to come.
+- The LMU Data Center tour moved from Tuesday, December 1, to Tuesday,
+  December 8.
 - Your app reads the saved data in your repository for now. In the
   [data access lesson](data-access.md), the data moves to S3 or RDS, and
   the agent gets access to only what it needs. It's a guide and videos,

@@ -9,9 +9,9 @@ change it. Then you try a write from your instance, and it's refused.
 
 ## How this lesson works
 
-The data center tour is postponed, so there's no class meeting on Tuesday,
-December 1. This lesson takes its place, and you work through it on your own
-schedule.
+The data center tour moved to Tuesday, December 8, so there's no class
+meeting on Tuesday, December 1. This lesson takes its place, and you work
+through it on your own schedule.
 
 It starts on production. If `agent.yourname.com` doesn't answer your known
 question yet, finish [Staging and production](staging-and-production.md)
@@ -1016,15 +1016,21 @@ push is on GitHub.
 ## 5. What's next
 
 - By Thursday, December 3, at 1:45 PM, Milestone 2 is due. We meet in class
-  that day, and it starts with help on Milestone 2 and on this lesson. If
-  the tour moves to Thursday, I'll say so in the General Teams channel.
+  that day. It starts with a review of staging and production and of this
+  lesson, and then we work through
+  [Evals and a schedule](evals-and-schedule.md).
 - By Tuesday, December 8, at 1:45 PM, Exercise 10 is due, with both parts.
-- On Tuesday, December 8, you show Milestone 3 in class: your agent answers
-  a question from your data on AWS. You built that today.
+- By Tuesday, December 8, at 1:45 PM, Milestone 3 is due: your agent answers
+  a question from your data on AWS. You built that today. You don't show it
+  in class. I check it on your production site, and
+  [Evals and a schedule](evals-and-schedule.md#7-whats-next) says what to
+  submit.
 - Refusal isn't part of this lesson. Your agent already has a refusal rule,
-  and its first test is an eval case on December 8.
-- The data center tour has no new date yet. The questions you posted in
-  Brightspace still count.
+  and its first test is an eval case in
+  [Evals and a schedule](evals-and-schedule.md).
+- The data center tour is Tuesday, December 8, for the whole session. Meet
+  at University Hall, in front of Einstein Bros. Bagels, at 1:45 PM. The
+  questions you posted in Brightspace still count.
 - The [Project 02 requirements](../projects/project-02.md#dates) have the
   dates.
 

@@ -29,8 +29,8 @@ could teach. I'd rather you own one small system than assemble a large one,
 so the project is now a system you can draw, defend, and fix. These are the
 changes:
 
-- M4 is gone. M2 now includes the move from staging to production, and M3
-  moved to Tuesday, December 8.
+- The M4 from the first version is gone. M2 now includes the move from
+  staging to production, and M3 moved to Tuesday, December 8.
 - The agent needs a tool, a step limit, and a refusal. Memory is cut, and
   structured output is optional.
 - The trigger can be a schedule, such as cron.
@@ -49,10 +49,22 @@ On November 24, M2 moved from December 1 to Thursday, December 3, at 1:45
 PM. The staging and production lesson has no class meeting, so you have
 more time to do it on your own.
 
-On December 1, the LMU Data Center tour was postponed, with the date to
-come. The [data access lesson](../guides/data-access.md) took its place, as
-a guide and videos with no class meeting. Exercise 10 gained a second part,
-your evidence from that lesson.
+On December 1, the LMU Data Center tour was postponed. The
+[data access lesson](../guides/data-access.md) took its place, as a guide
+and videos with no class meeting. Exercise 10 gained a second part, your
+evidence from that lesson.
+
+On December 2, the tour was set for Tuesday, December 8, and it takes the
+whole session. Three things changed because of it:
+
+- The evals, the schedule, and the outside monitor moved to the December 3
+  class, in [Evals and a schedule](../guides/evals-and-schedule.md).
+- M3 is still due Tuesday, December 8, but you don't show it in class. I
+  check it on your production site.
+- The blog post and LinkedIn draft get a written guide and no class time.
+
+The final submission is also named M4 now, so every checkpoint has a
+number. Its date, its points, and its areas are the same.
 
 ## Dates
 
@@ -69,8 +81,8 @@ a late one loses 10% per day, down to a floor of 50%.
 | Tue 11/24 | No class meeting. Staging and production is a guide and videos that you work through on your own schedule | |
 | Tue 12/1 | No class meeting. The [data access lesson](../guides/data-access.md) is a guide and videos: your data moves to S3 or RDS, and your agent gets access to only what it needs. Nothing is due | |
 | Thu 12/3, 1:45 PM | M2: your app is live at your production address, `agent.yourname.com`, behind a password, and one commit moved from staging to production through GitHub Actions. Submit both addresses and both passwords in Brightspace | 75 |
-| Tue 12/8 | M3: your agent answers a grounded question with a tool, from your data on AWS. You'll show it live in class. Exercise 10 is due | 75 |
-| Thu 12/10, 1:45 PM | Project 02 is submitted, with the areas no milestone covers | 90 |
+| Tue 12/8, 1:45 PM | M3: your agent answers a grounded question with a tool, from your data on AWS. You don't show it in class, because class that day is the LMU Data Center tour. I check it on your production site. In Brightspace, submit your repository URL and the commit that has your three marked eval cases, and tell me if an address or a password changed since M2. Exercise 10 is due | 75 |
+| Thu 12/10, 1:45 PM | M4: Project 02 is submitted, with the areas no earlier milestone covers | 90 |
 | Mon 12/14 to Thu 12/17 | Final whiteboard interview, by appointment, worth a separate 300 points | |
 
 ## Requirements
@@ -208,8 +220,9 @@ needed, what you built, and how you know it works. They also prepare you for
 the final interview, where you'll explain the same system out loud and
 without notes.
 
-You have to draft the LinkedIn post, but publishing it is up to you. We'll
-work on both in class on December 8.
+You have to draft the LinkedIn post, but publishing it is up to you. The
+two posts don't get class time. A short guide for both comes out by
+Tuesday, December 8.
 
 ## How the 300 points are earned
 
@@ -218,7 +231,7 @@ yourself first. A claim the live system contradicts earns no credit for that
 claim.
 
 Each area is graded at the milestone in the second column. The areas marked
-Final are graded on the submitted project.
+M4 are graded on the submitted project.
 
 | Area | Graded at | Points | What is assessed | Check I run |
 | --- | --- | --- | --- | --- |
@@ -226,13 +239,13 @@ Final are graded on the submitted project.
 | Architecture decision | M1 | 30 | Two designs with costs and tradeoffs, your choice and what it gave up, and the diagram | I read them against your PRD |
 | System on AWS | M2 | 40 | The app at `agent.yourname.com` over HTTPS, behind the access gate | I open the live address without the password, then with it |
 | Environments and deployment | M2 | 35 | Three environments, GitHub Actions deploying, secrets handled, and one change shown moving through | I find one commit in your Actions history that deployed to staging and then to production |
-| Agent | M3 | 50 | The job's repeated work, done with a tool, a step limit, and a refusal. You can defend the line between fixed steps and agent decisions | I send three of your eval inputs and one out-of-scope request, then compare the answers with your expected answers |
+| Agent | M3 | 50 | The job's repeated work, done with a tool, a step limit, and a refusal. You can defend the line between fixed steps and agent decisions | I send your three marked eval questions and one out-of-scope request to your production site, then compare the answers with your expected answers |
 | Grounding | M3 | 25 | Answers drawn from your data in S3 or RDS, reached with access to only what the agent needs | I ask a question only your data answers, and I read the IAM policy or the database user's permissions |
-| Evals and trace | Final | 40 | Five cases you wrote, with recorded results, including failures, and one readable trace | I run the eval set from a clean clone with one command |
-| Operations | Final | 15 | The access gate, the cost controls, and an outside monitor | I request the agent without access, and your index shows the budget alert, the spend limit, and the monitor |
-| Schedule | Final | 10 | Your workflow runs without you starting it, and the page shows its latest result | I read the time of the latest run on the page |
-| Decision record and index | Final | 10 | Your three-part decision record, and a submission index that lets me check the system | I repeat the check your decision record names |
-| Blog post and LinkedIn draft | Final | 15 | A general reader can follow what you built, why, and how you know it works | I read both as a general reader |
+| Evals and trace | M4 | 40 | Five cases you wrote, with recorded results, including failures, and one readable trace | I run the eval set from a clean clone with one command |
+| Operations | M4 | 15 | The access gate, the cost controls, and an outside monitor | I request the agent without access, and your index shows the budget alert, the spend limit, and the monitor |
+| Schedule | M4 | 10 | Your workflow runs without you starting it, and the page shows its latest result | I read the time of the latest run on the page |
+| Decision record and index | M4 | 10 | Your three-part decision record, and a submission index that lets me check the system | I repeat the check your decision record names |
+| Blog post and LinkedIn draft | M4 | 15 | A general reader can follow what you built, why, and how you know it works | I read both as a general reader |
 | Total | | 300 | | |
 
 A simple design that meets every requirement earns full credit, and adding
@@ -255,7 +268,7 @@ services doesn't add points. The late policy is in the
 - Date your observations. Mark anything unverified instead of filling in the
   result you expected.
 
-Submit through the Project 02 submission in Brightspace:
+Submit through the Project 02 M4 assignment in Brightspace:
 
 1. Your repository URL, your live HTTPS address, and your final commit SHA.
 2. Your blog post, as a link or a file.
@@ -274,7 +287,8 @@ it as an interview for the job you chose.
 
 When you book, you'll give a link to your updated resume. The resume links
 to your GitHub portfolio and to your project. The booking link and the
-study guide come out by December 10.
+study guide come out by Tuesday, December 8, and we practice in pairs in
+class on December 10.
 
 Be ready to:
 

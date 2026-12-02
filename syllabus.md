@@ -261,8 +261,8 @@ The late policy for projects applies to each one.
 |---|---|---|---:|
 | M1 | PRD, data source, two architectures with cost estimates, your choice and reason, and a diagram | Tue 11/17 | 60 |
 | M2 | App live at `agent.yourname.com` behind a password, and one change moved from staging to production | Thu 12/3, 1:45 PM | 75 |
-| M3 | Agent answering a grounded question with a tool, from your data on AWS, shown live in class | Tue 12/8 | 75 |
-| Final | The submitted project, with the areas no milestone covers | Thu 12/10, 1:45 PM | 90 |
+| M3 | Agent answering a grounded question with a tool, from your data on AWS, checked on your production site | Tue 12/8, 1:45 PM | 75 |
+| M4 | The submitted project, with the areas no earlier milestone covers | Thu 12/10, 1:45 PM | 90 |
 
 M2 needs a working staging environment. The application runs fine without
 one, which makes it the first thing skipped under deadline pressure.
@@ -277,7 +277,7 @@ including a changed constraint, then a five-minute debrief. The system you
 defend is the one you built for a job you chose, so this is a simulated
 interview for that job. When you book, you'll give a link to your updated
 resume, which links to your GitHub portfolio and your project. The booking
-link and the study guide come out by December 10.
+link and the study guide come out by Tuesday, December 8.
 
 ## Semester at a glance
 
@@ -285,7 +285,7 @@ link and the study guide come out by December 10.
 |---|---|
 | 1-8 | Networking foundations, then the cloud arc. Exercises 01-06, Project 1 |
 | 9 | Midterm whiteboard interviews Monday through Wednesday, then AWS migration Thursday |
-| 10-15 | The AWS migration, then Project 02, the job-description-driven build. Exercises 07-10, milestones M1-M3 |
+| 10-15 | The AWS migration, then Project 02, the job-description-driven build. Exercises 07-10, milestones M1-M4 |
 | Finals | Final whiteboard interview |
 
 Thanksgiving week meets once, on Zoom. Tuesday, November 24 is remote, and you
@@ -337,10 +337,10 @@ Labor Day and Autumn Day fall on days this course doesn't meet.
 | Thu 11/19 | A workflow and an agent, continued: the workflow rebuilt from steps you write first, then the agent with one tool and a step limit, and the comparison | Bring Tuesday's `workflow.py` run and your `my-workflow-and-agent` wiki page. | |
 | Tue 11/24 | No class meeting. Staging and production: your agent behind a page, checks in GitHub Actions, a staging deploy, and promotion to production. CI/CD and DevOps. You work through the [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/staging-and-production.md) and its videos on your own schedule | Have your AWS site working. If you get stuck, post in the course's General Teams channel, or send me a DM. | Ex09 |
 | Thu 11/26 | No class, Thanksgiving | | |
-| Tue 12/1 | No class meeting. Data access: your data in S3 or RDS with least privilege, as a [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/data-access.md) and videos. The LMU Data Center tour is postponed | Have your agent live on staging and production. | |
-| Thu 12/3 | Help with M2 and the data access lesson, a schedule for your workflow, and final interview practice | Submit M2 before class at 1:45 PM. Bring where you are in the data access lesson. | M2 |
-| Tue 12/8 | M3 shown live in class, then evals: five cases you write and one trace. Then the blog post and LinkedIn draft workshop, and an outside monitor | Bring three questions your data can answer, with the answers you expect. | Ex10, M3 |
-| Thu 12/10 | Final interview practice in pairs, and a course retrospective | Submit Project 02 before class at 1:45 PM. | Project 02 |
+| Tue 12/1 | No class meeting. Data access: your data in S3 or RDS with least privilege, as a [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/data-access.md) and videos. The LMU Data Center tour moved to Tuesday, December 8 | Have your agent live on staging and production. | |
+| Thu 12/3 | Staging, production, and data access in review. Then evals, a schedule for your workflow, and an outside monitor, in one [guide](https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/evals-and-schedule.md) | Submit M2 before class at 1:45 PM. Bring three questions your data can answer, with the answers you expect. | M2 |
+| Tue 12/8 | LMU Data Center tour, for the whole session. Meet at University Hall, in front of Einstein Bros. Bagels, at 1:45 PM | Submit M3 and Exercise 10 before 1:45 PM. Bring earplugs if loud sound bothers you. | Ex10, M3 |
+| Thu 12/10 | Final interview practice in pairs, and a course retrospective | Submit M4, the final Project 02 submission, before class at 1:45 PM. | M4 |
 
 Professor Ken Summers leads the full class session on November 5, in Hilton
 113, with his Troubleshooting Road Show. That evening, Brandon Kulik from Deloitte will
@@ -378,6 +378,13 @@ Thursday, December 3, at 1:45 PM.
 The December 1 revision postpones the LMU Data Center tour, with the date to
 come. The data access lesson takes its place, as a guide and videos, and
 Exercise 10 gains a second part.
+
+The December 2 revision sets the LMU Data Center tour for Tuesday, December
+8, for the whole session. The evals, the schedule, and the outside monitor
+move to December 3, the last class for Project 02 work. M3 is checked on
+your production site and isn't shown in class. The final submission is now
+named M4, which isn't the M4 removed on November 23. The Project 02
+requirements list every change.
 
 ### Prepare before class
 
