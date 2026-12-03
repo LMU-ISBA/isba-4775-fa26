@@ -22,50 +22,6 @@ interview.
 | What's graded? | I grade what the system does and how well you can show it. Your choice of design isn't scored |
 | Where do I start? | Start with [Find three postings for Project 02](../guides/find-your-project-02-postings.md) |
 
-## What changed on November 23
-
-The first version asked for more parts than our three remaining classes
-could teach. I'd rather you own one small system than assemble a large one,
-so the project is now a system you can draw, defend, and fix. These are the
-changes:
-
-- The M4 from the first version is gone. M2 now includes the move from
-  staging to production, and M3 moved to Tuesday, December 8.
-- The agent needs a tool, a step limit, and a refusal. Memory is cut, and
-  structured output is optional.
-- The trigger can be a schedule, such as cron.
-- Operations is the access gate, the cost controls, and an outside monitor.
-  The rate limit and the analytics event are cut.
-- Evals went from 10 cases to five, and from 15 points to 40. Your agent
-  can draft the cases, and you decide which ones stay.
-- The decision record has three parts.
-- Your data can live in S3 or RDS.
-- Exercise 10 is one real failure from your own project and your evidence
-  from the data access lesson, due December 8.
-
-If you already built a part that was cut, you can keep it.
-
-On November 24, M2 moved from December 1 to Thursday, December 3, at 1:45
-PM. The staging and production lesson has no class meeting, so you have
-more time to do it on your own.
-
-On December 1, the LMU Data Center tour was postponed. The
-[data access lesson](../guides/data-access.md) took its place, as a guide
-and videos with no class meeting. Exercise 10 gained a second part, your
-evidence from that lesson.
-
-On December 2, the tour was set for Tuesday, December 8, and it takes the
-whole session. Three things changed because of it:
-
-- The evals, the schedule, and the outside monitor moved to the December 3
-  class, in [Evals and a schedule](../guides/evals-and-schedule.md).
-- M3 is still due Tuesday, December 8, but you don't show it in class. I
-  check it on your production site.
-- The blog post and LinkedIn draft get a written guide and no class time.
-
-The final submission is also named M4 now, so every checkpoint has a
-number. Its date, its points, and its areas are the same.
-
 ## Dates
 
 Each milestone is graded when it's due. Its points are the areas of the
