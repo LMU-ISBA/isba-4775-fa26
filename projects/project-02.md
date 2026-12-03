@@ -36,8 +36,8 @@ changes:
 - The trigger can be a schedule, such as cron.
 - Operations is the access gate, the cost controls, and an outside monitor.
   The rate limit and the analytics event are cut.
-- Evals went from 10 cases to five that you write by hand, and from 15
-  points to 40.
+- Evals went from 10 cases to five, and from 15 points to 40. Your agent
+  can draft the cases, and you decide which ones stay.
 - The decision record has three parts.
 - Your data can live in S3 or RDS.
 - Exercise 10 is one real failure from your own project and your evidence
@@ -99,7 +99,7 @@ after the table add detail where a row needs it.
 | 5 | Schedule | Something other than you starts your workflow. A cron schedule on your instance counts, and so does an event from a second system. The page shows the latest result | A run you didn't start, with its result on the page |
 | 6 | Environments | You keep local, staging, and production environments. GitHub Actions deploys your changes, and secrets stay out of the repository | One commit followed from staging to production |
 | 7 | Operations | Put an access gate on the app. Set an AWS budget alert and a spend limit with your model provider. Have an outside monitor tell you when the system is down | Each one demonstrated |
-| 8 | Evals | Write at least five cases by hand, with expected answers drawn from your data. One of them is a request the agent should refuse. The set runs from a clean clone with one command | Recorded results, including failures, and one trace a reader can follow |
+| 8 | Evals | Keep at least five cases you've read, edited, and can defend, with expected answers drawn from your data and confirmed with code. Your agent can draft them. One of them is a request the agent should refuse. The set runs from a clean clone with one command | Recorded results, including failures, and one trace a reader can follow |
 | 9 | Architecture decision | Design two architectures that differ in a way that matters. Choose one and say what you gave up | The comparison and the decision record |
 | 10 | Explain it | Write a blog post and draft a LinkedIn post, both for someone who isn't technical | Both submitted |
 | 11 | Engineering record | Keep a README and a submission index. Every system will be different, so the index tells me how to check yours | `docs/project-02-submission.md` |
@@ -241,7 +241,7 @@ M4 are graded on the submitted project.
 | Environments and deployment | M2 | 35 | Three environments, GitHub Actions deploying, secrets handled, and one change shown moving through | I find one commit in your Actions history that deployed to staging and then to production |
 | Agent | M3 | 50 | The job's repeated work, done with a tool, a step limit, and a refusal. You can defend the line between fixed steps and agent decisions | I send your three marked eval questions and one out-of-scope request to your production site, then compare the answers with your expected answers |
 | Grounding | M3 | 25 | Answers drawn from your data in S3 or RDS, reached with access to only what the agent needs | I ask a question only your data answers, and I read the IAM policy or the database user's permissions |
-| Evals and trace | M4 | 40 | Five cases you wrote, with recorded results, including failures, and one readable trace | I run the eval set from a clean clone with one command |
+| Evals and trace | M4 | 40 | Five cases you can defend, with recorded results, including failures, and one readable trace | I run the eval set from a clean clone with one command |
 | Operations | M4 | 15 | The access gate, the cost controls, and an outside monitor | I request the agent without access, and your index shows the budget alert, the spend limit, and the monitor |
 | Schedule | M4 | 10 | Your workflow runs without you starting it, and the page shows its latest result | I read the time of the latest run on the page |
 | Decision record and index | M4 | 10 | Your three-part decision record, and a submission index that lets me check the system | I repeat the check your decision record names |
