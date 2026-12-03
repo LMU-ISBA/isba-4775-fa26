@@ -422,15 +422,20 @@ keep it. The check is the same: your page shows a run you didn't start.
 
 ### Show the latest result on the page
 
+When cron runs your workflow, nobody is at a terminal to read the output.
+So the workflow saves its result and the time it ran in a file. Your app
+is a separate program, and that file is how the result gets from one to
+the other. The page shows it, and the time on the page is your proof that
+a run happened without you.
+
 Start on your laptop. Ask:
 
 ```text
-Read workflow.py and my app. Make three changes:
+Read workflow.py and my app. Make two changes:
 
 - workflow.py saves its result and the time it ran in a file. The
   file's path comes from the environment. Keep the file out of Git.
 - My page shows the latest result and its time.
-- Add /health: no password, answers "ok" to GET and HEAD.
 
 Run the tests and ruff. Then run workflow.py once on my laptop and
 tell me how to see the page.
@@ -439,9 +444,6 @@ tell me how to see the page.
 The result file's path comes from the environment because a deploy
 replaces your project folder. A result file kept there would disappear on
 the next deploy, so on your instance it lives somewhere else.
-
-The `/health` route is for section 6. An outside monitor can't sign in,
-and a page that asks for a password counts as down to it.
 
 Open the page and find the result and its time. Then move the change
 through, the way you did in
@@ -502,9 +504,19 @@ every few minutes and emails you when it fails.
 
 UptimeRobot's free plan is enough, and it doesn't ask for a card.
 
-The monitor checks the `/health` route you added in section 5. If you
-skipped section 5, ask your agent for that route alone, then push and
-promote it.
+An outside monitor can't sign in, and a page that asks for a password
+counts as down to it. So your app needs one address with no password that
+says nothing except that it's running. Ask:
+
+```text
+Add a route to my app, /health: no password, answers "ok" to GET
+and HEAD. Run the tests and ruff, then commit and push.
+```
+
+Watch for four green check marks, check
+`https://staging.yourname.com/health` in your browser, and promote, the
+way you did in [section 3 of Data access](data-access.md#3-release-it).
+You should see `ok` and no password prompt.
 
 1. Create an account at https://uptimerobot.com with the email you check
    most.
