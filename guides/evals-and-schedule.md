@@ -468,9 +468,15 @@ Show me the cron line and explain each part before you add it.
 ```
 
 Read the line with your agent's explanation. The first five parts say when
-it runs, and the rest is the command. Cron doesn't load your environment
-file by itself, so the command has to. That file holds your password and
-your API key, so its permissions stay as they are.
+it runs, and the rest is the command.
+
+Your production service gets its settings from the environment file when
+it starts: your API key, your database address, and now the result file's
+path. Cron starts your workflow with none of them, so the workflow would
+have no key and no path. The command has to read that file first, and
+that's what "the same settings the production service uses" asks for. The
+file holds your password and your API key, so its permissions, the rule
+for who can read it, stay as they are.
 
 Wait five minutes and reload your production page. You should see a result
 with a time you didn't choose. Reload after five more minutes, and the time
