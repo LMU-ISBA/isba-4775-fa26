@@ -508,11 +508,16 @@ If your instance stops, nothing on your instance can tell you. An outside
 monitor is a service on someone else's computers that requests your address
 every few minutes and emails you when it fails.
 
-UptimeRobot's free plan is enough, and it doesn't ask for a card.
+Use UptimeRobot's Free plan. It costs nothing and asks for no card, and
+it gives you 50 monitors that check every 5 minutes and email you. You need
+two. Don't start a paid plan or a trial, because nothing in this lesson
+needs one.
 
 An outside monitor can't sign in, and a page that asks for a password
-counts as down to it. So your app needs one address with no password that
-says nothing except that it's running. Ask:
+counts as down to it. The Free plan can't send a password or accept a
+different answer as "up," since custom headers and statuses are paid
+features. So your app needs one address with no password that says nothing
+except that it's running. Ask:
 
 ```text
 Add a route to my app, /health: no password, answers "ok" to GET
@@ -524,17 +529,25 @@ Watch for four green check marks, check
 way you did in [section 3 of Data access](data-access.md#3-release-it).
 You should see `ok` and no password prompt.
 
-1. Create an account at https://uptimerobot.com with the email you check
-   most.
-2. Add a monitor. Choose HTTP(S) as the type.
+1. Create a free account at https://dashboard.uptimerobot.com/sign-up
+   with the email you check most. If it offers an upgrade, skip it.
+2. Add a monitor. Choose HTTP(S) as the type. The other types you'll see
+   are for other jobs, and some are paid.
 3. Enter `https://agent.yourname.com/health`.
-4. Set the interval to 5 minutes.
-5. Turn on the email alert.
-6. Add a second monitor the same way for
+4. Leave the interval at 5 minutes. That's the fastest the Free plan
+   checks.
+5. Keep the email alert on. Skip text messages and calls, which cost
+   credits.
+6. Leave every other setting as it is, and save.
+7. Add a second monitor the same way for
    `https://staging.yourname.com/health`.
 
 Both monitors should show Up within a few minutes. The rest of your app
 still asks for the password, and UptimeRobot never gets it.
+
+The Free plan has no maintenance windows, so a deploy that restarts your
+app at the wrong moment can send a down email. If one arrives right after
+a push and the next check is Up, that's what happened.
 
 If a monitor shows Down while the address works in your browser, ask your
 agent what `/health` answers on that site.
@@ -546,7 +559,8 @@ Stop the staging service on my instance. Don't touch production.
 ```
 
 Within about five minutes, the staging monitor turns red and an email
-arrives. Then ask:
+arrives. It can take that long because the Free plan checks every 5
+minutes. Then ask:
 
 ```text
 Start the staging service again and check that it answers.
