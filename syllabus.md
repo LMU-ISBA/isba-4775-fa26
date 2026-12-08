@@ -272,12 +272,15 @@ one, which makes it the first thing skipped under deadline pressure.
 **Monday, December 14, through Thursday, December 17**, by appointment, for
 25 minutes.
 
-Same format as the midterm: twenty minutes on your own system from memory,
-including a changed constraint, then a five-minute debrief. The system you
-defend is the one you built for a job you chose, so this is a simulated
-interview for that job. When you book, you'll give a link to your updated
-resume, which links to your GitHub portfolio and your project. The booking
-link and the study guide come out by Tuesday, December 8.
+Twenty minutes on your own system from memory, including a changed
+constraint, then five minutes of feedback. The system you explain is the
+one you built for a job you chose, so this is a simulated interview for
+that job. A pre-interview recording is due the night before your
+appointment. When you book, you'll give your Project 02 repository URL.
+Update your resume first so that it links to your GitHub profile and to
+your Project 02 blog post. The
+[final interview study guide](guides/final-interview-study-guide.md) has
+the booking link, the rubric, and the recording steps.
 
 ## Semester at a glance
 

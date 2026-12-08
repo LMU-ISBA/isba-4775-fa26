@@ -35,6 +35,8 @@ leads the November 5 session, and Job Scout begins November 10.
 | November 5 | Professor Ken Summers: Troubleshooting Road Show, the full session in Hilton 113 |
 | November 10 | Job Scout 1: LLM calls, structured output, retrieval tools, and the first loop. Complete the [Claude API setup](guides/claude-api-access.md) by November 9 |
 | November 12 | Job Scout 2: tools, state, stop conditions, a human approval step, a Resend digest, and integration failures. Create a Resend account by November 11 |
+| By December 10, 1:45 PM | [Blog post and LinkedIn draft](guides/blog-post-and-linkedin-draft.md), due with Project 02 Milestone 4 |
+| December 14 to 17 | Final interviews in Hilton 114, by appointment. Prepare with the [final interview study guide](guides/final-interview-study-guide.md) |
 
 On November 5, Brandon Kulik from Deloitte will speak on "Consulting in the
 Age of AI." The evening event runs from 6:00 to 7:00 PM in Hilton 107.

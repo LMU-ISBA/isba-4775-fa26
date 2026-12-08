@@ -623,8 +623,9 @@ limit leaves `/health` out so it never blocks your monitor.
 - On Tuesday, December 8, we tour the LMU Data Center for the whole
   session. Meet at University Hall, in front of Einstein Bros. Bagels, at
   1:45 PM. The room is loud, so bring earplugs if loud sound bothers you.
-- The blog post and the LinkedIn draft don't get class time. A short guide
-  for both comes out by Tuesday, December 8.
+- The blog post and the LinkedIn draft don't get class time. The
+  [blog post and LinkedIn draft guide](blog-post-and-linkedin-draft.md) has
+  the steps.
 - By Thursday, December 10, at 1:45 PM, Milestone 4 is due. It's the final
   Project 02 submission, with the areas no earlier milestone covers. The
   [Project 02 requirements](../projects/project-02.md#how-the-300-points-are-earned)
