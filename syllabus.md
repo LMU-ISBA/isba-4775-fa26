@@ -91,7 +91,7 @@ By the end of this course you can:
 | Project 1, Own Your Corner of the Internet | 125 |
 | Midterm whiteboard interview | 125 |
 | Project 02, the job-description-driven build | 300 |
-| Final whiteboard interview | 300 |
+| Final interview | 300 |
 | **Total** | **1000** |
 
 Projects are 42.5% and interviews are 42.5%. This course grades whether you can
@@ -250,7 +250,7 @@ Zapier, Power Automate, or code.
 Your system has to be both deterministic and agentic, and you have to defend
 where the line between them falls. Knowing which parts should be a fixed workflow
 and which should be agentic is a design judgment, and it is the obvious
-curveball: your API costs tripled, so what moves out of the agent?
+changed constraint: your API costs tripled, so what moves out of the agent?
 
 ### Milestones
 
@@ -267,7 +267,7 @@ The late policy for projects applies to each one.
 M2 needs a working staging environment. The application runs fine without
 one, which makes it the first thing skipped under deadline pressure.
 
-## Final whiteboard interview, 300 points
+## Final interview, 300 points
 
 **Monday, December 14, through Thursday, December 17**, by appointment, for
 25 minutes.
@@ -289,7 +289,7 @@ the booking link, the rubric, and the recording steps.
 | 1-8 | Networking foundations, then the cloud arc. Exercises 01-06, Project 1 |
 | 9 | Midterm whiteboard interviews Monday through Wednesday, then AWS migration Thursday |
 | 10-15 | The AWS migration, then Project 02, the job-description-driven build. Exercises 07-10, milestones M1-M4 |
-| Finals | Final whiteboard interview |
+| Finals | Final interview |
 
 Thanksgiving week meets once, on Zoom. Tuesday, November 24 is remote, and you
 join with the Zoom link in Brightspace's Week 13 module rather than coming to
