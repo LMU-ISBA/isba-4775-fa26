@@ -208,6 +208,34 @@ Your link has to work by your deadline, 11:59 PM the night before your
 appointment. A link that doesn't open or a missing transcript fails the
 check, so don't skip steps 12 and 13.
 
+## Rehearse out loud, five times
+
+Reading your notes isn't practice. Stand at a whiteboard or a sheet of
+paper, say both answers out loud, and draw as you talk. Do that at least
+five times before your interview. Your pre-interview recording can be one
+of the five.
+
+Record each run on your phone or in Zoom, then watch it once. Look for
+where you stopped, where you said "the agent did it," and which part you
+skipped. Fix one thing in the next run.
+
+The recording covers Tell me about yourself and the opening question. You
+can rehearse the challenge question the same way, so it doesn't surprise
+you.
+
+Your coding agent can score a run. Give it the transcript, the video
+file, or a link to the recording under this prompt:
+
+```text
+Here is my practice run. Read
+https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
+and score it on the rubric. Give me a level for each part, the reason, and
+one thing to fix in my next run. Don't rewrite my answer.
+```
+
+If you give it only the transcript, it can't see your drawing. Check the
+drawing yourself against the six parts in the rubric.
+
 ## Practice with a person first
 
 Say your answers aloud to a classmate, friend, family member, or roommate
