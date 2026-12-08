@@ -1,0 +1,282 @@
+# Final interview study guide
+
+Your final interview is a simulated interview for the job you chose. You draw
+the system you built for Project 02, explain it, defend your choices, and
+adapt it. You work from memory, without notes, your repository, or a coding
+agent.
+
+Interviews run Monday, December 14, through Thursday, December 17, in Hilton
+114, and are worth 300 points. Before yours, do these four things:
+
+1. Update your resume, because the booking form asks for a link to it. Your
+   resume links to your GitHub portfolio and to your project.
+2. Book one 25-minute appointment:
+
+   https://calendly.com/greg-lontok/4775-final-interview-fa26
+
+3. Submit your pre-interview recording by 11:59 PM the night before your
+   appointment. A late recording earns 0 of its 30 points.
+4. Practice aloud with a person, then with Claude Code or Codex.
+
+You can change your appointment in Calendly until your recording deadline
+passes. After that, the appointment and the deadline stand. The syllabus
+says a missed interview can't be rescheduled and scores zero.
+
+The syllabus says the final has the same format as the midterm. That has
+changed. This guide replaces that text and the short description in the
+Project 02 requirements.
+
+## How the 25 minutes run
+
+| Minutes | What happens |
+| --- | --- |
+| 0 to 1 | Tell me about yourself. You answer in about 60 seconds, for the posting you chose |
+| 1 to 7 | The opening question. You draw your system on the whiteboard and explain it as you draw |
+| 7 to 13 | Follow-ups on your choices |
+| 13 to 16 | Your own failure, the one you wrote up in Exercise 10 |
+| 16 to 20 | One changed constraint. You revise your drawing to answer it |
+| 20 to 25 | Feedback. I'll name one strength and one thing to practice before a real interview |
+
+The opening question is the same for everyone:
+
+```text
+Tell me about your project.
+```
+
+End your Tell me about yourself with a bridge, a sentence that leads into
+your project, so the opening question follows from it.
+
+## How you're scored
+
+| Part | Points |
+| --- | --- |
+| Pre-interview recording, pass or fail | 30 |
+| Tell me about yourself | 30 |
+| Explain it: your drawing and your explanation | 80 |
+| Defend it: the follow-ups | 90 |
+| Adapt it: your failure and the changed constraint | 70 |
+
+Explain it, Defend it, and Adapt it are the three interview areas. Each
+area, and Tell me about yourself, gets one level. An A earns 100% of the
+points, a B 85%, a C 70%, and a D 50%. No meaningful attempt is an F and
+earns 0.
+
+| | A | B | C | D |
+| --- | --- | --- | --- | --- |
+| Tell me about yourself | About 60 seconds. Covers your education, your initiative (something you started on your own), your relevant work, one personal detail, and two words from the posting. Ends with a clear bridge into your project | A clear bridge, but one target is missing or it runs past 90 seconds | Most targets, but the bridge is weak or missing | A list of facts with no tie to the posting and no bridge |
+| Explain it | Draws the whole system from memory: how the posting leads to the page, then `/ask`, the agent, its tool, the data on AWS, and the GitHub Actions pipeline that deploys it. Says what each part is for | The whole system, with one part vague or misplaced | The main parts, but the order or the data path is unclear | Names parts but can't connect them |
+| Defend it | Gives a reason for each choice, and says what you decided and what your coding agent built | Reasons for most. One answer is only "what" or "the agent did it" | Says what for most, and why for few | Mostly guesses |
+| Adapt it | The failure has the symptom, how you found the cause, the fix, and how you checked it. The changed constraint has your assumptions, a revised drawing, one tradeoff, how you'd verify it, and what could get worse | Both done, with one step missing | One done well, and the other thin | Guesses a fix, or adds parts with no reason |
+
+If your design differs from the one we built in class, draw your own
+equivalent of each part.
+
+## Rules that can cost points
+
+- A hint is when I give you the answer to a question about your project.
+  I'll ask before I give one, and you can decline and say what you'd check
+  instead. The first hint in the interview is free. Each later hint takes
+  10 points from the interview area it came in, but never below that area's
+  D level. I set each level first, then subtract hint points. A question
+  that guides you through your own system isn't a hint.
+- Say what you decided and what your coding agent built. One "the agent did
+  it" answer is the B line in Defend it. If you can't separate the two at
+  all in an interview area, that area scores a D.
+- "I don't know, I'd check X" scores better than an invented detail. An
+  invented detail drops its interview area one level, at most once per area
+  and never below D. Saying a part works when you didn't build it counts as
+  an invented detail.
+
+The interview scores your explanation, and Project 02's points score the
+build. An honest, accurate account of what exists and what's missing can
+still earn an A.
+
+## What you know in advance
+
+You know the rubric, the opening question, the seven kinds of follow-up,
+and the four categories of changed constraint. You don't know which
+follow-ups I'll ask or which specific change you'll get, so prepare all of
+them.
+
+The follow-ups come from these seven kinds:
+
+1. Why you chose this posting, and how your system fits it.
+2. Why you chose X over Y, from your decision record.
+3. Where the workflow ends and the agent starts.
+4. How the agent reaches its data, and what it can't reach.
+5. How a change gets from your laptop to production.
+6. How you know it works: your evals, a trace, and the monitor.
+7. What you decided and what your coding agent built.
+
+For each one, say what you did and why, because Defend it scores the reason.
+
+For your failure, reread `docs/exercise-10.md` in your repository. Be ready
+to give the symptom, how you found the cause, the fix, and how you checked
+it. If you didn't write one up, pick a real failure from your project now
+and prepare the same four points.
+
+The changed constraint comes from one of four categories. Use these to
+practice the method, since the interview uses a different change.
+
+| Category | A change to practice with |
+| --- | --- |
+| Model cost | Your model's price doubles next month |
+| Model performance | After a model update, your agent gets one kind of question wrong |
+| Provider goes down | The AWS region your instance runs in is unavailable for four hours |
+| Smaller budget | You have $5 a month for the whole system |
+
+For any change, state your assumptions, revise the affected part of your
+drawing, and give one tradeoff. Then say how you'd verify the new design
+and what it could make worse. The LMU Data Center tour on December 8 gives
+you material for "provider goes down": power, cooling, network, and what
+happens when a part fails.
+
+## Make your pre-interview recording
+
+The pre-interview recording is a practice run of both questions, Tell me
+about yourself and the opening question, at a whiteboard. I ask for it so
+that your first full attempt doesn't happen in the interview. It's worth 30
+points, pass or fail. It passes when all four of these are true:
+
+- You submitted the link by 11:59 PM the night before your appointment. A
+  late recording earns 0.
+- The link opens for me and the transcript shows, or you uploaded the video
+  file and the transcript file.
+- You answer both questions in the recording.
+- Your drawing is visible. A sheet of paper counts as a whiteboard.
+
+There's no length check. Aim for the interview's lengths, about 60 seconds
+and about 6 minutes. Record at least a day before your deadline. Zoom
+usually takes about twice the recording's length to process it, and
+sometimes much longer.
+
+Record it as a cloud recording in your LMU Zoom account:
+
+1. Sign in at https://lmula.zoom.us with your LMU account.
+2. Open Settings, then Recording. Under "Advanced cloud recording
+   settings," check "Create audio transcript." Select Save.
+3. Start a meeting by yourself. Point the camera at your whiteboard or
+   paper.
+4. If you don't see Record, open More. Select Record, then Record to the
+   Cloud. If Record to the Cloud is missing, check that Zoom is signed in
+   with your LMU account.
+5. Answer both questions, and draw while you explain.
+6. Stop the recording and end the meeting.
+7. Wait for two emails from Zoom. The first says the recording is ready,
+   and the second says the transcript is ready.
+8. Back at https://lmula.zoom.us, open "Recordings & Transcripts," then the
+   Cloud recordings tab. Open your recording and select Share.
+9. Set "Who can view" to "Everyone with the recording link."
+10. Open More settings. Turn on "Viewers can download" and "Viewers can
+    see transcript."
+11. Turn off Passcode, and don't set an expiration date. Select Save.
+12. Copy the link and open it in a private browser window. You can also
+    ask a classmate to open it.
+13. Confirm that the video plays and the transcript shows.
+14. Submit the link in Brightspace, in the assignment named "Pre-interview
+    recording."
+
+You're done when Brightspace shows your submission before your deadline.
+
+If your link won't open in the private window, open the recording in Zoom
+and download the video file and the transcript file. Upload both to the same
+assignment. If the transcript email hasn't come after a day, check the
+setting in step 2 and record again.
+
+Your link has to work by your deadline, 11:59 PM the night before your
+appointment. A link that doesn't open or a missing transcript fails the
+check, so don't skip steps 12 and 13.
+
+## Practice with a person first
+
+Say your answers aloud to a classmate, friend, family member, or roommate
+before you type them to a coding agent. Give your partner the rubric and
+three questions to ask after any claim: why, how do you know, and what if
+that's wrong.
+
+Run the first 20 minutes in the interview's shape, on a whiteboard or
+paper. Then score each part together on the rubric, pick your weakest
+part, and try that answer again. We do this in pairs in class on Thursday,
+December 10.
+
+## Practice with Claude Code or Codex
+
+Run these three prompts in your Project 02 repository. Say each answer aloud
+before you send it, and draw on paper when your coding agent asks about your
+system.
+
+To draft your Tell me about yourself, paste this with your resume's link
+or text under it:
+
+```text
+Read my posting and my resume without changing files. Ask me one question
+at a time about my education, initiative, relevant work, and one personal
+detail. Then help me write a 60-second "Tell me about yourself" in my own
+words. Use two words from the posting and end with a bridge into my
+project.
+```
+
+To run a full mock interview:
+
+```text
+Read this repository and
+https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
+without changing files. Run a mock final interview in that shape. Ask one
+question at a time and wait for my answer. Score me on the rubric at the
+end.
+```
+
+To drill one interview area, swap in the name of your weakest:
+
+```text
+Drill me on Defend it. Ask one follow-up at a time and wait for my answer
+before you give feedback. Don't change files.
+```
+
+Check your coding agent's corrections against your own repository, since it
+can make mistakes.
+
+### Optional: study with /teach
+
+`/teach` is a Claude Code skill that builds short lessons and remembers
+what you've learned between sessions. It writes files, so it runs in its
+own folder that Git ignores. That keeps new files out of your repository
+after the December 10 deadline.
+
+1. In a terminal, not inside Claude Code, install the plugin:
+
+   ```bash
+   claude plugin install mattpocock-skills@claude-plugins-official
+   ```
+
+2. Tell Git to ignore the folder with this line:
+
+   ```text
+   interview-prep/
+   ```
+
+   Before Thursday, December 10, at 1:45 PM, add it to `.gitignore` in your
+   Project 02 repository, then commit and push. After that time, add it to
+   `.git/info/exclude` instead. That file stays on your laptop and is never
+   committed.
+3. From the top folder of your repository, make the folder and start
+   Claude Code in it. `--add-dir ..` lets Claude Code read your repository
+   from inside that folder:
+
+   ```bash
+   mkdir interview-prep
+   cd interview-prep
+   claude --add-dir ..
+   ```
+
+4. Type:
+
+   ```text
+   /teach my Project 02 system, for my final interview
+   ```
+
+   It asks about your goal first, then writes short lessons as HTML files in
+   `interview-prep/lessons/`. To continue another day, start Claude Code in
+   that folder the same way and type `/teach` again.
+5. In a second terminal, run `git status` in your repository. It should
+   list nothing from `interview-prep/`.
