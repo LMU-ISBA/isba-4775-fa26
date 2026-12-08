@@ -17,15 +17,11 @@ Interviews run Monday, December 14, through Thursday, December 17, in Hilton
 
 3. Submit your pre-interview recording by 11:59 PM the night before your
    appointment. A late recording earns 0 of its 30 points.
-4. Practice aloud with a person, then with Claude Code or Codex.
+4. Practice aloud with a person, then with a coding agent.
 
 You can change your appointment in Calendly until your recording deadline
 passes. After that, the appointment and the deadline stand. The syllabus
 says a missed interview can't be rescheduled and scores zero.
-
-The syllabus says the final has the same format as the midterm. That has
-changed. This guide replaces that text and the short description in the
-Project 02 requirements.
 
 ## How the 25 minutes run
 
@@ -34,18 +30,17 @@ Project 02 requirements.
 | 0 to 1 | Tell me about yourself. You answer in about 60 seconds, for the posting you chose |
 | 1 to 7 | The opening question. You draw your system on the whiteboard and explain it as you draw |
 | 7 to 13 | Follow-ups on your choices |
-| 13 to 16 | Your own failure, the one you wrote up in Exercise 10 |
+| 13 to 16 | A challenge you ran into, and how you overcame it |
 | 16 to 20 | One changed constraint. You revise your drawing to answer it |
 | 20 to 25 | Feedback. I'll name one strength and one thing to practice before a real interview |
 
-The opening question is the same for everyone:
+End your Tell me about yourself with a bridge, a sentence that leads into
+your project. The opening question follows from it, and it's the same for
+everyone:
 
 ```text
 Tell me about your project.
 ```
-
-End your Tell me about yourself with a bridge, a sentence that leads into
-your project, so the opening question follows from it.
 
 ## How you're scored
 
@@ -55,7 +50,7 @@ your project, so the opening question follows from it.
 | Tell me about yourself | 30 |
 | Explain it: your drawing and your explanation | 80 |
 | Defend it: the follow-ups | 90 |
-| Adapt it: your failure and the changed constraint | 70 |
+| Adapt it: your challenge and the changed constraint | 70 |
 
 Explain it, Defend it, and Adapt it are the three interview areas. Each
 area, and Tell me about yourself, gets one level. An A earns 100% of the
@@ -67,7 +62,7 @@ earns 0.
 | Tell me about yourself | About 60 seconds. Covers your education, your initiative (something you started on your own), your relevant work, one personal detail, and two words from the posting. Ends with a clear bridge into your project | A clear bridge, but one target is missing or it runs past 90 seconds | Most targets, but the bridge is weak or missing | A list of facts with no tie to the posting and no bridge |
 | Explain it | Draws the whole system from memory: how the posting leads to the page, then `/ask`, the agent, its tool, the data on AWS, and the GitHub Actions pipeline that deploys it. Says what each part is for | The whole system, with one part vague or misplaced | The main parts, but the order or the data path is unclear | Names parts but can't connect them |
 | Defend it | Gives a reason for each choice, and says what you decided and what your coding agent built | Reasons for most. One answer is only "what" or "the agent did it" | Says what for most, and why for few | Mostly guesses |
-| Adapt it | The failure has the symptom, how you found the cause, the fix, and how you checked it. The changed constraint has your assumptions, a revised drawing, one tradeoff, how you'd verify it, and what could get worse | Both done, with one step missing | One done well, and the other thin | Guesses a fix, or adds parts with no reason |
+| Adapt it | The challenge has the symptom, how you found the cause, the fix, and how you checked it. The changed constraint has your assumptions, a revised drawing, one tradeoff, how you'd verify it, and what could get worse | Both done, with one step missing | One done well, and the other thin | Guesses a fix, or adds parts with no reason |
 
 If your design differs from the one we built in class, draw your own
 equivalent of each part.
@@ -95,9 +90,9 @@ still earn an A.
 ## What you know in advance
 
 You know the rubric, the opening question, the seven kinds of follow-up,
-and the four categories of changed constraint. You don't know which
-follow-ups I'll ask or which specific change you'll get, so prepare all of
-them.
+the challenge question, and the four categories of changed constraint. You
+don't know which follow-ups I'll ask or which specific change you'll get,
+so prepare all of them.
 
 The follow-ups come from these seven kinds:
 
@@ -111,10 +106,16 @@ The follow-ups come from these seven kinds:
 
 For each one, say what you did and why, because Defend it scores the reason.
 
-For your failure, reread `docs/exercise-10.md` in your repository. Be ready
-to give the symptom, how you found the cause, the fix, and how you checked
-it. If you didn't write one up, pick a real failure from your project now
-and prepare the same four points.
+The challenge question is also the same for everyone:
+
+```text
+What was a challenge you ran into on this project, and how did you
+overcome it?
+```
+
+Pick something that broke or didn't work in your system. Give the symptom,
+how you found the cause, the fix, and how you checked it. Your Exercise 10
+write-up in `docs/exercise-10.md` is a good place to start.
 
 The changed constraint comes from one of four categories. Use these to
 practice the method, since the interview uses a different change.
@@ -200,7 +201,7 @@ paper. Then score each part together on the rubric, pick your weakest
 part, and try that answer again. We do this in pairs in class on Thursday,
 December 10.
 
-## Practice with Claude Code or Codex
+## Practice with a coding agent
 
 Run these three prompts in your Project 02 repository. Say each answer aloud
 before you send it, and draw on paper when your coding agent asks about your
