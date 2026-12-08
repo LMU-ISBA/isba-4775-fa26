@@ -8,10 +8,14 @@ agent.
 Interviews run Monday, December 14, through Thursday, December 17, in Hilton
 114, and are worth 300 points. Before yours, do these four things:
 
-1. Update your resume so that it links to your GitHub portfolio and to your
-   project.
-2. Book one 25-minute appointment. The booking form asks for your Project 02
-   repository URL:
+1. Update your resume so that it links to your GitHub profile and to your
+   Project 02 blog post. Your Project 02 repository is private, so publish
+   the post where anyone can open it: as a Markdown file in your public
+   `career-platform` repository, as a page on your resume site, as a LinkedIn
+   article, or on a blogging platform such as Medium or Substack. Your Tell
+   me about yourself and the first practice prompt both draw on your resume.
+2. Book one 25-minute appointment by Friday, December 11. The booking form
+   asks for your Project 02 repository URL:
 
    https://calendly.com/greg-lontok/4775-final-interview-fa26
 
@@ -34,6 +38,11 @@ says a missed interview can't be rescheduled and scores zero.
 | 16 to 20 | One changed constraint. You revise your drawing to answer it |
 | 20 to 25 | Feedback. I'll name one strength and one thing to practice before a real interview |
 
+Arrive five minutes early and bring nothing. Markers and the whiteboard
+are in the room, and your phone and laptop stay in your bag. Your
+appointment ends at its scheduled time, so a late start shortens your
+interview.
+
 End your Tell me about yourself with a bridge, a sentence that leads into
 your project. The opening question follows from it, and it's the same for
 everyone:
@@ -55,17 +64,21 @@ Tell me about your project.
 Explain it, Defend it, and Adapt it are the three interview areas. Each
 area, and Tell me about yourself, gets one level. An A earns 100% of the
 points, a B 85%, a C 70%, and a D 50%. No meaningful attempt is an F and
-earns 0.
+earns 0. When an answer sits between two levels, it gets the higher one.
+
+You won't get a score in the room, so the feedback can stay on what to
+practice. Scores post in Brightspace after all interviews finish.
 
 | | A | B | C | D |
 | --- | --- | --- | --- | --- |
-| Tell me about yourself | About 60 seconds. Covers your education, your initiative (something you started on your own), your relevant work, one personal detail, and two words from the posting. Ends with a clear bridge into your project | A clear bridge, but one target is missing or it runs past 90 seconds | Most targets, but the bridge is weak or missing | A list of facts with no tie to the posting and no bridge |
-| Explain it | Draws the whole system from memory: how the posting leads to the page, then `/ask`, the agent, its tool, the data on AWS, and the GitHub Actions pipeline that deploys it. Says what each part is for | The whole system, with one part vague or misplaced | The main parts, but the order or the data path is unclear | Names parts but can't connect them |
+| Tell me about yourself | About 60 seconds. Covers your education, your initiative (something you started on your own), your relevant work, one personal detail (something that makes you memorable, such as a hobby, and it can tie to the job), and two skills or responsibilities named in the posting. Ends with a clear bridge into your project | A clear bridge, but one target is missing or it runs past 90 seconds | Most targets, but the bridge is weak or missing | A list of facts with no tie to the posting and no bridge |
+| Explain it | Draws all six parts from memory: how the posting leads to the page, `/ask`, the agent, its tool, the data on AWS, and the GitHub Actions pipeline that deploys it. Says what each part is for | Five parts are clear. One is missing, vague, or misplaced | The main parts, but the order or the data path is unclear | Names parts but can't connect them |
 | Defend it | Gives a reason for each choice, and says what you decided and what your coding agent built | Reasons for most. One answer is only "what" or "the agent did it" | Says what for most, and why for few | Mostly guesses |
 | Adapt it | The challenge has the symptom, how you found the cause, the fix, and how you checked it. The changed constraint has your assumptions, a revised drawing, one tradeoff, how you'd verify it, and what could get worse | Both done, with one step missing | One done well, and the other thin | Guesses a fix, or adds parts with no reason |
 
 If your design differs from the one we built in class, draw your own
-equivalent of each part.
+equivalent of each part. A part you didn't build still counts when you draw
+where it goes, say it's missing, and say what it's for.
 
 ## Rules that can cost points
 
@@ -94,7 +107,7 @@ the challenge question, and the four categories of changed constraint. You
 don't know which follow-ups I'll ask or which specific change you'll get,
 so prepare all of them.
 
-The follow-ups come from these seven kinds:
+I'll ask about three follow-ups, from these seven kinds:
 
 1. Why you chose this posting, and how your system fits it.
 2. Why you chose X over Y, from your decision record.
@@ -127,6 +140,9 @@ practice the method, since the interview uses a different change.
 | Provider goes down | The AWS region your instance runs in is unavailable for four hours |
 | Smaller budget | You have $5 a month for the whole system |
 
+Two of these are about cost, so know what your system costs each month and
+which part costs the most.
+
 For any change, state your assumptions, revise the affected part of your
 drawing, and give one tradeoff. Then say how you'd verify the new design
 and what it could make worse. The LMU Data Center tour on December 8 gives
@@ -142,10 +158,11 @@ points, pass or fail. It passes when all four of these are true:
 
 - You submitted the link by 11:59 PM the night before your appointment. A
   late recording earns 0.
-- The link opens for me and the transcript shows, or you uploaded the video
-  file and the transcript file.
+- The link opens for me and the transcript shows. If you used the Box or
+  Google Drive fallback below, both files open for me.
 - You answer both questions in the recording.
-- Your drawing is visible. A sheet of paper counts as a whiteboard.
+- Your drawing is visible. A sheet of paper counts as a whiteboard, and
+  your face doesn't have to be on camera.
 
 There's no length check. Aim for the interview's lengths, about 60 seconds
 and about 6 minutes. Record at least a day before your deadline. Zoom
@@ -181,7 +198,9 @@ Record it as a cloud recording in your LMU Zoom account:
 You're done when Brightspace shows your submission before your deadline.
 
 If your link won't open in the private window, open the recording in Zoom
-and download the video file and the transcript file. Upload both to the same
+and download the video file and the transcript file. Upload both to one
+folder in Box or Google Drive, and share the folder so anyone with the link
+can view it. Open that link in a private window, then submit it in the same
 assignment. If the transcript email hasn't come after a day, check the
 setting in step 2 and record again.
 
@@ -214,8 +233,8 @@ or text under it:
 Read my posting and my resume without changing files. Ask me one question
 at a time about my education, initiative, relevant work, and one personal
 detail. Then help me write a 60-second "Tell me about yourself" in my own
-words. Use two words from the posting and end with a bridge into my
-project.
+words. Use two skills or responsibilities named in the posting and end
+with a bridge into my project.
 ```
 
 To run a full mock interview:
