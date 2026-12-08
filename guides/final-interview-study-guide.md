@@ -8,9 +8,10 @@ agent.
 Interviews run Monday, December 14, through Thursday, December 17, in Hilton
 114, and are worth 300 points. Before yours, do these four things:
 
-1. Update your resume, because the booking form asks for a link to it. Your
-   resume links to your GitHub portfolio and to your project.
-2. Book one 25-minute appointment:
+1. Update your resume so that it links to your GitHub portfolio and to your
+   project.
+2. Book one 25-minute appointment. The booking form asks for your Project 02
+   repository URL:
 
    https://calendly.com/greg-lontok/4775-final-interview-fa26
 
