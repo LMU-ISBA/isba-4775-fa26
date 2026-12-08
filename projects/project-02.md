@@ -39,7 +39,7 @@ a late one loses 10% per day, down to a floor of 50%.
 | Thu 12/3, 1:45 PM | M2: your app is live at your production address, `agent.yourname.com`, behind a password, and one commit moved from staging to production through GitHub Actions. Submit both addresses and both passwords in Brightspace | 75 |
 | Tue 12/8, 1:45 PM | M3: your agent answers a grounded question with a tool, from your data on AWS. You don't show it in class, because class that day is the LMU Data Center tour. I check it on your production site. In Brightspace, submit your repository URL and the commit that has your three marked eval cases, and tell me if an address or a password changed since M2. Exercise 10 is due | 75 |
 | Thu 12/10, 1:45 PM | M4: Project 02 is submitted, with the areas no earlier milestone covers | 90 |
-| Mon 12/14 to Thu 12/17 | Final whiteboard interview, by appointment, worth a separate 300 points | |
+| Mon 12/14 to Thu 12/17 | Final interview, by appointment, worth a separate 300 points | |
 
 ## Requirements
 
@@ -240,7 +240,9 @@ LinkedIn draft: (paste it below this line)
 ```
 
 If your blog post is a file, commit it to your repository and link to it.
-Your LinkedIn draft stays out of the repository because it names you.
+A link to a public copy also works, and your resume needs one before your
+final interview. Your LinkedIn draft stays out of the repository because it
+names you.
 
 I grade the repository at the commit you submit, and the live system as it
 is after 1:45 PM on December 10. Keep the system running through your final
@@ -250,23 +252,27 @@ interview.
 
 Final interviews run Monday, December 14, through Thursday, December 17, by
 appointment. Each one is 25 minutes: 20 minutes on your own system from
-memory, including a changed constraint, then a five-minute debrief. Treat
-it as an interview for the job you chose.
+memory, including a changed constraint, then five minutes of feedback.
+Treat it as an interview for the job you chose.
 
-When you book, you'll give your Project 02 repository URL. Update your
-resume before your interview so that it links to your GitHub portfolio and
-to your project. The booking link and the study guide come out by Tuesday,
-December 8, and we practice in pairs in class on December 10.
+The [final interview study guide](../guides/final-interview-study-guide.md)
+has the booking link, the rubric, and the steps for the pre-interview
+recording, which is due the night before your appointment. When you book,
+you'll give your Project 02 repository URL. Update your resume before your
+interview so that it links to your GitHub profile and to your Project 02
+blog post. We practice in pairs in class on December 10.
 
 Be ready to:
 
+- Answer "Tell me about yourself" in about 60 seconds.
 - Draw your architecture and trace a request through it.
 - Explain why you chose it over your other design.
 - Show where the agent decides and where fixed steps run.
 - Explain where your data came from and how you know the answers are right.
 - Show one place where the default answer wasn't good enough, and what you
   did instead.
-- Diagnose a failure, and discuss your costs.
+- Describe a challenge you ran into and how you overcame it, and discuss
+  your costs.
 
 ## Costs
 
