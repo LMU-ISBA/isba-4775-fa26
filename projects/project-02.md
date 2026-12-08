@@ -253,10 +253,10 @@ appointment. Each one is 25 minutes: 20 minutes on your own system from
 memory, including a changed constraint, then a five-minute debrief. Treat
 it as an interview for the job you chose.
 
-When you book, you'll give a link to your updated resume. The resume links
-to your GitHub portfolio and to your project. The booking link and the
-study guide come out by Tuesday, December 8, and we practice in pairs in
-class on December 10.
+When you book, you'll give your Project 02 repository URL. Update your
+resume before your interview so that it links to your GitHub portfolio and
+to your project. The booking link and the study guide come out by Tuesday,
+December 8, and we practice in pairs in class on December 10.
 
 Be ready to:
 
