@@ -224,15 +224,27 @@ services doesn't add points. The late policy is in the
 - Date your observations. Mark anything unverified instead of filling in the
   result you expected.
 
-Submit through the Project 02 M4 assignment in Brightspace:
+Submit through the Project 02 M4 assignment in Brightspace. Copy these
+lines into your submission and fill in each one:
 
-1. Your repository URL, your live HTTPS address, and your final commit SHA.
-2. Your blog post, as a link or a file.
-3. Your LinkedIn post draft. It stays out of the repository because it names
-   you.
-4. Your staging and production passwords, so I can get past the access gate.
+```text
+Repository URL:
+Final commit hash:
+Production URL:
+Production password:
+Staging URL:
+Staging password:
+Eval command:
+Blog post link:
+LinkedIn draft: (paste it below this line)
+```
 
-Keep the system running through your final interview.
+If your blog post is a file, commit it to your repository and link to it.
+Your LinkedIn draft stays out of the repository because it names you.
+
+I grade the repository at the commit you submit, and the live system as it
+is after 1:45 PM on December 10. Keep the system running through your final
+interview.
 
 ## The final interview
 
