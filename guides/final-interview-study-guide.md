@@ -233,8 +233,9 @@ and score it on the rubric. Give me a level for each part, the reason, and
 one thing to fix in my next run. Don't rewrite my answer.
 ```
 
-If you give it only the transcript, it can't see your drawing. Check the
-drawing yourself against the six parts in the rubric.
+If you give it only the transcript, it can't see your drawing. Add a photo
+or a screenshot of the drawing, so it can check the six parts in the
+rubric.
 
 ## Practice with a person first
 
