@@ -177,8 +177,9 @@ the final interview, where you'll explain the same system out loud and
 without notes.
 
 You have to draft the LinkedIn post, but publishing it is up to you. The
-two posts don't get class time. A short guide for both comes out by
-Tuesday, December 8.
+two posts don't get class time. The
+[blog post and LinkedIn draft guide](../guides/blog-post-and-linkedin-draft.md)
+has the steps.
 
 ## How the 300 points are earned
 
