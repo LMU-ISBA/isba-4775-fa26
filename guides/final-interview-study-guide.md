@@ -333,7 +333,13 @@ if the install fails, use the four-flows prompt above.
 Git ignores. That keeps new files out of the repository you submitted.
 
 1. Open your Project 02 repository in VS Code and start a new Claude Code
-   session. Send:
+   session. Name it, so you can find it again:
+
+   ```text
+   /rename interview-prep
+   ```
+
+   Then send:
 
    ```text
    /plugins
@@ -390,7 +396,7 @@ lists any, ask your coding agent to move them into `interview-prep/`.
 Explain each lesson's diagram aloud. Then close your laptop and draw all
 four flows as one drawing, from memory, in six minutes.
 
-To continue another day, open Claude Code in your repository and send:
+To continue another day, open your `interview-prep` session and send:
 
 ```text
 /mattpocock-skills:teach continue in interview-prep/
