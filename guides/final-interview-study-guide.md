@@ -386,13 +386,6 @@ Git ignores. That keeps new files out of the repository you submitted.
    If it asks about your goal, answer in one sentence. It writes each
    lesson as an HTML file in `interview-prep/lessons/`.
 
-You're done when all four lessons open in your browser.
-
-Then check two things. Check one "built" mark in each lesson against your
-repository, since your coding agent can make mistakes. And ask your coding
-agent to run `git status`. It should list no new or changed files. If it
-lists any, ask your coding agent to move them into `interview-prep/`.
-
 Explain each lesson's diagram aloud. Then close your laptop and draw all
 four flows as one drawing, from memory, in six minutes.
 
