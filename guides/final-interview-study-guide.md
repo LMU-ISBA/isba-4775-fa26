@@ -29,18 +29,15 @@ says a missed interview can't be rescheduled and scores zero.
 
 ## How the 25 minutes run
 
-| Minutes | The interviewer says |
-| --- | --- |
-| 0 to 1 | "Tell me about yourself." |
-| 1 to 7 | "Tell me about your project." |
-| 7 to 13 | Three follow-ups, one at a time |
-| 13 to 16 | "What was a challenge you ran into on this project, and how did you overcome it?" |
-| 16 to 20 | The changed constraint, then "Revise your drawing." |
-| 20 to 25 | Feedback: one strength, and one thing to practice before a real interview |
-
-Answer the first question in about 60 seconds, for the posting you chose.
-For the second, draw your system on the whiteboard and explain it as you
-draw.
+| When | Part | What the interviewer says | Points |
+| --- | --- | --- | ---: |
+| Before the interview | Pre-interview recording | Submit your practice recording by 11:59 PM the night before your appointment. | 30 (pass/fail) |
+| 0 to 1 min | Tell me about yourself | "Tell me about yourself." | 30 |
+| 1 to 11 min | Explain it | "Tell me about your project. Start with the problem it solves for someone in your posting. Draw your system and walk me through the request, automation, deployment, and verification flows." | 100 |
+| 11 to 14 min | Defend it | "Tell me about one design choice you made. Why did you choose that approach, and what did your coding agent do?" | 70 |
+| 14 to 20 min | Adapt it | First 2 minutes: "What was a challenge you ran into on this project, and how did you overcome it?" Next 4 minutes, after I give you a changed constraint: "How would you revise your drawing, and why?" | 70 |
+| 20 to 25 min | Feedback | "Here's one thing you did well and one thing to practice before a real interview." | Ungraded |
+| Total | 25 minutes in the room | | 300 |
 
 Arrive five minutes early and bring nothing. Markers and the whiteboard
 are in the room, and your phone and laptop stay in your bag. Your
@@ -48,27 +45,10 @@ appointment ends at its scheduled time, so a late start shortens your
 interview.
 
 End your Tell me about yourself with a bridge, a sentence that leads into
-your project. The opening question follows from it, and it's the same for
-everyone:
-
-```text
-Tell me about your project.
-```
-
-Start with the problem before you draw. Say who in the posting has the
-problem, what they need, and what your system does about it. That's the
-first of the six parts in Explain it, how the posting leads to the page,
-and it shows you understand the problem your system solves.
+your project. When I ask about the project, start with who has the problem and what they
+need. Then use one drawing to explain all four flows.
 
 ## How you're scored
-
-| Part | Points |
-| --- | --- |
-| Pre-interview recording, pass or fail | 30 |
-| Tell me about yourself | 30 |
-| Explain it: your drawing and your explanation | 80 |
-| Defend it: the follow-ups | 90 |
-| Adapt it: your challenge and the changed constraint | 70 |
 
 Explain it, Defend it, and Adapt it are the three interview areas. Each
 area, and Tell me about yourself, gets one level. An A earns 100% of the
@@ -81,8 +61,8 @@ practice. Scores post in Brightspace after all interviews finish.
 | | A | B | C | D |
 | --- | --- | --- | --- | --- |
 | Tell me about yourself | About 60 seconds. Covers your education, your initiative (something you started on your own), your relevant work, one personal detail (something that makes you memorable, such as a hobby, and it can tie to the job), and two skills or responsibilities named in the posting. Ends with a clear bridge into your project | A clear bridge, but one target is missing or it runs past 90 seconds | Most targets, but the bridge is weak or missing | A list of facts with no tie to the posting and no bridge |
-| Explain it | Draws all six parts from memory: how the posting leads to the page, `/ask`, the agent, its tool, the data on AWS, and the GitHub Actions pipeline that deploys it. Says what each part is for | Five parts are clear. One is missing, vague, or misplaced | The main parts, but the order or the data path is unclear | Names parts but can't connect them |
-| Defend it | Gives a reason for each choice, and says what you decided and what your coding agent built | Reasons for most. One answer is only "what" or "the agent did it" | Says what for most, and why for few | Mostly guesses |
+| Explain it | Connects the posting to the page. Draws and explains all four flows from memory, including how a request reaches `/ask`, the agent, its tool, and the data on AWS, and how GitHub Actions deploys a change | One flow or connection is missing or unclear. The rest are clear | Explains some flows, but several connections are missing or unclear | Names parts but can't connect them |
+| Defend it | Explains why you chose the approach and what you and your coding agent each did | Explains the choice, but the reason or who did what needs a follow-up | Describes the choice but gives little reason for it | Mostly guesses |
 | Adapt it | The challenge has the symptom, how you found the cause, the fix, and how you checked it. The changed constraint has your assumptions, a revised drawing, one tradeoff, how you'd verify it, and what could get worse | Both done, with one step missing | One done well, and the other thin | Guesses a fix, or adds parts with no reason |
 
 If your design differs from the one we built in class, draw your own
@@ -111,12 +91,9 @@ still earn an A.
 
 ## What you know in advance
 
-You know the rubric, the opening question, the seven kinds of follow-up,
-the challenge question, and the four categories of changed constraint. You
-don't know which follow-ups I'll ask or which specific change you'll get,
-so prepare all of them.
-
-I'll ask about three follow-ups, from these seven kinds:
+You know the interview questions in the schedule. The specific changed
+constraint will be new. To prepare for Defend it, pick one design choice
+you can explain. These seven practice topics can help you find one:
 
 1. Why you chose this posting, and how your system fits it.
 2. Why you chose X over Y, from your decision record.
@@ -125,8 +102,6 @@ I'll ask about three follow-ups, from these seven kinds:
 5. How a change gets from your laptop to production.
 6. How you know it works: your evals, a trace, and the monitor.
 7. What you decided and what your coding agent built.
-
-For each one, say what you did and why, because Defend it scores the reason.
 
 The challenge question is also the same for everyone:
 
@@ -174,7 +149,7 @@ points, pass or fail. It passes when all four of these are true:
   your face doesn't have to be on camera.
 
 There's no length check. Aim for the interview's lengths, about 60 seconds
-and about 6 minutes. Record at least a day before your deadline. Zoom
+and about 10 minutes. Record at least a day before your deadline. Zoom
 usually takes about twice the recording's length to process it, and
 sometimes much longer.
 
@@ -243,7 +218,7 @@ one thing to fix in my next run. Don't rewrite my answer.
 ```
 
 If you give it only the transcript, it can't see your drawing. Add a photo
-or a screenshot of the drawing, so it can check the six parts in the
+or a screenshot of the drawing, so it can check the four flows against the
 rubric.
 
 ## Practice with a person first
@@ -297,17 +272,15 @@ can make mistakes.
 
 ### Study your four flows
 
-A flow is one path through your system. Your system has four: the request
-flow, the automation flow, the deployment flow, and the verification flow.
-The flows are a way to study, and the rubric still scores the six parts in
-Explain it.
+A flow is one path through your system. Practice explaining each path as
+you draw it.
 
-| Flow | What it follows | What it prepares |
-| --- | --- | --- |
-| Request | A question from the page to `/ask`, the agent, its tool, the data on AWS, and back | Five of the six parts, and follow-ups 1 and 4 |
-| Automation | The schedule, the workflow, and the latest result on the page | Follow-up 3 |
-| Deployment | A change from your laptop through GitHub Actions to staging and production | The sixth part, and follow-up 5 |
-| Verification | Your evals, a trace, the monitor, and your cost limits | Follow-up 6, and "how you'd verify it" in Adapt it |
+| Flow | What to explain |
+| --- | --- |
+| Request | How a question goes from the page through `/ask`, the agent, and its tool to the data on AWS, and how the answer gets back |
+| Automation | What runs on a schedule and how the latest result reaches the page |
+| Deployment | How a change gets from your laptop through GitHub Actions to staging and production |
+| Verification | How you use evals, a trace, the monitor, and your cost limits to check the system |
 
 To see your own four flows on one page, paste this in your Project 02
 repository:
@@ -318,7 +291,7 @@ to .git/info/exclude. Then write one page, interview-prep/four-flows.html,
 and open it. Draw four diagrams of my system as it's built: request
 flow, automation flow, deployment flow, and verification flow. Mark
 each part as built, missing, or not verified, and name the file that
-shows it. Under each diagram, list the rubric parts and the follow-ups
+shows it. Under each diagram, list the rubric parts and practice topics
 it covers, from
 https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
 ```
@@ -328,7 +301,7 @@ Check one "built" mark against your repository, since your coding agent can
 make mistakes.
 
 Explain each diagram aloud. Then close your laptop and draw all four flows
-as one drawing, from memory, in six minutes. Open the page again and circle
+from memory, explaining them as you go. Aim for 10 minutes. Open the page again and circle
 what you missed.
 
 ### Study with /teach
@@ -391,7 +364,7 @@ Git ignores. That keeps new files out of the repository you submitted.
    lesson as an HTML file in `interview-prep/lessons/`.
 
 Explain each lesson's diagram aloud. Then close your laptop and draw all
-four flows as one drawing, from memory, in six minutes.
+four flows from memory, explaining them as you go. Aim for 10 minutes.
 
 To continue another day, open your `interview-prep` session and send:
 
