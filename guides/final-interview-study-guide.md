@@ -29,14 +29,18 @@ says a missed interview can't be rescheduled and scores zero.
 
 ## How the 25 minutes run
 
-| Minutes | What happens |
+| Minutes | The interviewer says |
 | --- | --- |
-| 0 to 1 | Tell me about yourself. You answer in about 60 seconds, for the posting you chose |
-| 1 to 7 | The opening question. You draw your system on the whiteboard and explain it as you draw |
-| 7 to 13 | Follow-ups on your choices |
-| 13 to 16 | A challenge you ran into, and how you overcame it |
-| 16 to 20 | One changed constraint. You revise your drawing to answer it |
-| 20 to 25 | Feedback. I'll name one strength and one thing to practice before a real interview |
+| 0 to 1 | "Tell me about yourself." |
+| 1 to 7 | "Tell me about your project." |
+| 7 to 13 | Three follow-ups, one at a time |
+| 13 to 16 | "What was a challenge you ran into on this project, and how did you overcome it?" |
+| 16 to 20 | The changed constraint, then "Revise your drawing." |
+| 20 to 25 | Feedback: one strength, and one thing to practice before a real interview |
+
+Answer the first question in about 60 seconds, for the posting you chose.
+For the second, draw your system on the whiteboard and explain it as you
+draw.
 
 Arrive five minutes early and bring nothing. Markers and the whiteboard
 are in the room, and your phone and laptop stay in your bag. Your
