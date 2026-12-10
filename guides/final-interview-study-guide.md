@@ -332,31 +332,42 @@ if the install fails, use the four-flows prompt above.
 `/teach` writes files, so the prompt below keeps them in one folder that
 Git ignores. That keeps new files out of the repository you submitted.
 
-1. Open Claude Code in the top folder of your Project 02 repository.
-   Install the plugin, then reload:
+1. Open your Project 02 repository in VS Code and start a new Claude Code
+   session. Send:
+
+   ```text
+   /plugins
+   ```
+
+   That opens Manage plugins. On the Plugins tab, search for
+   `mattpocock-skills` and click Install. When it asks where to install,
+   choose "Install for you."
+
+   If the search finds nothing, open the Marketplaces tab, add this, and
+   give it a few seconds. Then search again:
+
+   ```text
+   anthropics/claude-plugins-official
+   ```
+
+   If you run Claude Code in a terminal instead, `/plugins` isn't there.
+   Send this line, and restart Claude Code if it asks:
 
    ```text
    /plugin install mattpocock-skills@claude-plugins-official
    ```
 
-   ```text
-   /reload-plugins
-   ```
-
-   If the install fails there, run this in a terminal, then start Claude
-   Code again:
-
-   ```bash
-   claude plugin install mattpocock-skills@claude-plugins-official
-   ```
+   Type `/teach` in the prompt box. You should see
+   `/mattpocock-skills:teach` in the list.
 
 2. Paste this prompt:
 
    ```text
-   /teach my Project 02 system for my final interview. My goal is to draw
-   and explain it from memory. First add interview-prep/ to
-   .git/info/exclude and make that folder. Use interview-prep/ as your
-   teaching workspace, and write every file there. Change no other file.
+   /mattpocock-skills:teach my Project 02 system for my final interview.
+   My goal is to draw and explain it from memory. First add
+   interview-prep/ to .git/info/exclude and make that folder. Use
+   interview-prep/ as your teaching workspace, and write every file there.
+   Change no other file.
    Use this repository and
    https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
    as your only sources. Write four short visual lessons: request flow,
@@ -379,8 +390,8 @@ lists any, ask your coding agent to move them into `interview-prep/`.
 Explain each lesson's diagram aloud. Then close your laptop and draw all
 four flows as one drawing, from memory, in six minutes.
 
-To continue another day, open Claude Code in your repository and type:
+To continue another day, open Claude Code in your repository and send:
 
 ```text
-/teach continue in interview-prep/
+/mattpocock-skills:teach continue in interview-prep/
 ```
