@@ -286,12 +286,51 @@ before you give feedback. Don't change files.
 Check your coding agent's corrections against your own repository, since it
 can make mistakes.
 
-### Optional: study with /teach
+### Study your four flows
+
+A flow is one path through your system. Your system has four: the request
+flow, the automation flow, the deployment flow, and the verification flow.
+The flows are a way to study, and the rubric still scores the six parts in
+Explain it.
+
+| Flow | What it follows | What it prepares |
+| --- | --- | --- |
+| Request | A question from the page to `/ask`, the agent, its tool, the data on AWS, and back | Five of the six parts, and follow-ups 1 and 4 |
+| Automation | The schedule, the workflow, and the latest result on the page | Follow-up 3 |
+| Deployment | A change from your laptop through GitHub Actions to staging and production | The sixth part, and follow-up 5 |
+| Verification | Your evals, a trace, the monitor, and your cost limits | Follow-up 6, and "how you'd verify it" in Adapt it |
+
+To see your own four flows on one page, paste this in your Project 02
+repository:
+
+```text
+Read this repository. Don't change my project files. Add interview-prep/
+to .git/info/exclude. Then write one page, interview-prep/four-flows.html,
+and open it. Draw four diagrams of my system as it's built: request
+flow, automation flow, deployment flow, and verification flow. Mark
+each part as built, missing, or not verified, and name the file that
+shows it. Under each diagram, list the rubric parts and the follow-ups
+it covers, from
+https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
+```
+
+You're done when the page opens in your browser and shows four diagrams.
+Check one "built" mark against your repository, since your coding agent can
+make mistakes.
+
+Explain each diagram aloud. Then close your laptop and draw all four flows
+as one drawing, from memory, in six minutes. Open the page again and circle
+what you missed.
+
+### Study with /teach
 
 `/teach` is a Claude Code skill that builds short lessons and remembers
-what you've learned between sessions. It writes files, so it runs in its
-own folder that Git ignores. That keeps new files out of your repository
-after the December 10 deadline.
+what you've learned between sessions. We use it in class on Thursday,
+December 10. It works only in Claude Code. With another coding agent, or
+if the install fails, use the four-flows prompt above.
+
+`/teach` writes files, so it runs in its own folder that Git ignores. That
+keeps new files out of the repository you submitted.
 
 1. In a terminal, not inside Claude Code, install the plugin:
 
@@ -299,22 +338,22 @@ after the December 10 deadline.
    claude plugin install mattpocock-skills@claude-plugins-official
    ```
 
-2. Tell Git to ignore the folder with this line:
+2. In your Project 02 repository, open the file `.git/info/exclude`. If the
+   four-flows prompt already added this line, skip this step. If not, add
+   the line and save:
 
    ```text
    interview-prep/
    ```
 
-   Before Thursday, December 10, at 1:45 PM, add it to `.gitignore` in your
-   Project 02 repository, then commit and push. After that time, add it to
-   `.git/info/exclude` instead. That file stays on your laptop and is never
-   committed.
+   That file stays on your laptop and is never committed.
 3. From the top folder of your repository, make the folder and start
-   Claude Code in it. `--add-dir ..` lets Claude Code read your repository
-   from inside that folder:
+   Claude Code in it. `mkdir -p` also works when the folder exists.
+   `--add-dir ..` lets Claude Code read your repository from inside that
+   folder:
 
    ```bash
-   mkdir interview-prep
+   mkdir -p interview-prep
    cd interview-prep
    claude --add-dir ..
    ```
@@ -322,11 +361,24 @@ after the December 10 deadline.
 4. Type:
 
    ```text
-   /teach my Project 02 system, for my final interview
+   /teach my Project 02 system for my final interview. My goal is to draw
+   and explain it from memory. Use the repository in the parent folder and
+   https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
+   as your only sources. Write four short visual lessons: request flow,
+   automation flow, deployment flow, and verification flow. Write all four
+   now, without waiting for me between lessons. Mark each part as built,
+   missing, or not verified. End each lesson by asking me to draw it from
+   memory. Don't change files outside this folder.
    ```
 
-   It asks about your goal first, then writes short lessons as HTML files in
-   `interview-prep/lessons/`. To continue another day, start Claude Code in
-   that folder the same way and type `/teach` again.
-5. In a second terminal, run `git status` in your repository. It should
+   If it asks about your goal, answer in one sentence. It writes each
+   lesson as an HTML file in `interview-prep/lessons/`. You're done with
+   this step when all four lessons open in your browser.
+5. Explain each lesson's diagram aloud. Then close your laptop and draw
+   all four flows as one drawing, from memory, in six minutes.
+6. Check one "built" mark in each lesson against your repository.
+7. In a second terminal, run `git status` in your repository. It should
    list nothing from `interview-prep/`.
+
+To continue another day, start Claude Code in that folder the same way and
+type `/teach` again.
