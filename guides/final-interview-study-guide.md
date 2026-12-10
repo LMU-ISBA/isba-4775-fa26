@@ -329,56 +329,58 @@ what you've learned between sessions. We use it in class on Thursday,
 December 10. It works only in Claude Code. With another coding agent, or
 if the install fails, use the four-flows prompt above.
 
-`/teach` writes files, so it runs in its own folder that Git ignores. That
-keeps new files out of the repository you submitted.
+`/teach` writes files, so the prompt below keeps them in one folder that
+Git ignores. That keeps new files out of the repository you submitted.
 
-1. In a terminal, not inside Claude Code, install the plugin:
+1. Open Claude Code in the top folder of your Project 02 repository.
+   Install the plugin, then reload:
+
+   ```text
+   /plugin install mattpocock-skills@claude-plugins-official
+   ```
+
+   ```text
+   /reload-plugins
+   ```
+
+   If the install fails there, run this in a terminal, then start Claude
+   Code again:
 
    ```bash
    claude plugin install mattpocock-skills@claude-plugins-official
    ```
 
-2. In your Project 02 repository, open the file `.git/info/exclude`. If the
-   four-flows prompt already added this line, skip this step. If not, add
-   the line and save:
-
-   ```text
-   interview-prep/
-   ```
-
-   That file stays on your laptop and is never committed.
-3. From the top folder of your repository, make the folder and start
-   Claude Code in it. `mkdir -p` also works when the folder exists.
-   `--add-dir ..` lets Claude Code read your repository from inside that
-   folder:
-
-   ```bash
-   mkdir -p interview-prep
-   cd interview-prep
-   claude --add-dir ..
-   ```
-
-4. Type:
+2. Paste this prompt:
 
    ```text
    /teach my Project 02 system for my final interview. My goal is to draw
-   and explain it from memory. Use the repository in the parent folder and
+   and explain it from memory. First add interview-prep/ to
+   .git/info/exclude and make that folder. Use interview-prep/ as your
+   teaching workspace, and write every file there. Change no other file.
+   Use this repository and
    https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
    as your only sources. Write four short visual lessons: request flow,
    automation flow, deployment flow, and verification flow. Write all four
    now, without waiting for me between lessons. Mark each part as built,
    missing, or not verified. End each lesson by asking me to draw it from
-   memory. Don't change files outside this folder.
+   memory.
    ```
 
    If it asks about your goal, answer in one sentence. It writes each
-   lesson as an HTML file in `interview-prep/lessons/`. You're done with
-   this step when all four lessons open in your browser.
-5. Explain each lesson's diagram aloud. Then close your laptop and draw
-   all four flows as one drawing, from memory, in six minutes.
-6. Check one "built" mark in each lesson against your repository.
-7. In a second terminal, run `git status` in your repository. It should
-   list nothing from `interview-prep/`.
+   lesson as an HTML file in `interview-prep/lessons/`.
 
-To continue another day, start Claude Code in that folder the same way and
-type `/teach` again.
+You're done when all four lessons open in your browser.
+
+Then check two things. Check one "built" mark in each lesson against your
+repository, since your coding agent can make mistakes. And ask your coding
+agent to run `git status`. It should list no new or changed files. If it
+lists any, ask your coding agent to move them into `interview-prep/`.
+
+Explain each lesson's diagram aloud. Then close your laptop and draw all
+four flows as one drawing, from memory, in six minutes.
+
+To continue another day, open Claude Code in your repository and type:
+
+```text
+/teach continue in interview-prep/
+```
