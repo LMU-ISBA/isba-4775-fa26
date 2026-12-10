@@ -55,6 +55,11 @@ everyone:
 Tell me about your project.
 ```
 
+Start with the problem before you draw. Say who in the posting has the
+problem, what they need, and what your system does about it. That's the
+first of the six parts in Explain it, how the posting leads to the page,
+and it shows you understand the problem your system solves.
+
 ## How you're scored
 
 | Part | Points |
