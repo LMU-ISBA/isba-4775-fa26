@@ -369,18 +369,13 @@ Git ignores. That keeps new files out of the repository you submitted.
 2. Paste this prompt:
 
    ```text
-   /mattpocock-skills:teach my Project 02 system for my final interview.
-   My goal is to draw and explain it from memory. First add
-   interview-prep/ to .git/info/exclude and make that folder. Use
-   interview-prep/ as your teaching workspace, and write every file there.
-   Change no other file.
-   Use this repository and
+   /mattpocock-skills:teach my Project 02 system for my final interview,
+   so I can draw and explain it from memory. Use only this repository and
    https://github.com/LMU-ISBA/isba-4775-fa26/blob/main/guides/final-interview-study-guide.md
-   as your only sources. Write four short visual lessons: request flow,
-   automation flow, deployment flow, and verification flow. Write all four
-   now, without waiting for me between lessons. Mark each part as built,
-   missing, or not verified. End each lesson by asking me to draw it from
-   memory.
+   Work only in interview-prep/, and add it to .git/info/exclude first.
+   Write four short lessons now: request flow, automation flow, deployment
+   flow, and verification flow. Mark each part built, missing, or not
+   verified.
    ```
 
    If it asks about your goal, answer in one sentence. It writes each
